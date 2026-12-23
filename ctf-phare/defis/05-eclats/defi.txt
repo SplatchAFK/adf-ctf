@@ -1,0 +1,16 @@
+titre: Les éclats de la lampe
+titre_en: The flashes of the lamp
+niveau: 2
+partie: L'escalier
+partie_en: The stairs
+consigne: eclats.txt note combien de temps la lampe est restée allumée, puis éteinte, en dixièmes de seconde : c'est du morse. Un éclat court dure 2, un long 6. Entre deux lettres, la lampe reste éteinte 6, et 14 entre deux mots.
+consigne: Le dernier mot du message est le secret du drapeau, 14 signes.
+consigne_en: eclats.txt records how long the lamp stayed on, then off, in tenths of a second: it is Morse code. A short flash lasts 2, a long one 6. Between letters the lamp stays off for 6, and for 14 between words.
+consigne_en: The last word of the message is the inside of the flag, 14 signs.
+indice: Commence par remplacer les nombres par des points, des traits et des espaces.
+indice: Un petit programme avec un dictionnaire morse fait le reste. L'alphabet morse est dans morse.txt.
+indice_en: Start by replacing the numbers with dots, dashes and spaces.
+indice_en: A small program with a Morse dictionary does the rest. The alphabet is in morse.txt.
+notion: python/dictionnaires
+notion: python/fichiers
+empreinte: 7ac0b34134630c050329c69d65bc6030b2d98aedd31c88a8e08135bc19033b41

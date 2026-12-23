@@ -1,0 +1,16 @@
+titre: Les deux jumeaux
+titre_en: The twins
+niveau: 2
+partie: Le couloir des coffres
+partie_en: The vault corridor
+consigne: comptes.csv donne, pour 300 personnes, l'empreinte SHA-256 de leur mot de passe et leur pense-bête. Sans sel, deux mots de passe identiques ont la même empreinte.
+consigne: Trouve les deux personnes qui ont le même, réunis leurs pense-bêtes, et ouvre la porte.
+consigne_en: comptes.csv gives, for 300 people, the SHA-256 fingerprint of their password and their reminder. Without salt, two identical passwords have the same fingerprint.
+consigne_en: Find the two people who share one, combine their reminders, and open the door.
+indice: cut, sort et uniq -d trouvent une valeur présente deux fois.
+indice: Il reste deux lettres inconnues : 676 essais.
+indice_en: cut, sort and uniq -d find a value that appears twice.
+indice_en: Two letters remain unknown: 676 tries.
+notion: mots-de-passe/hachage
+notion: shell/trier
+empreinte: bc56ced69bc95da051c865cc655d1344ba4d19ffd6eda33a5d8e340f1f525a65

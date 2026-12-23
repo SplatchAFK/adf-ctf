@@ -1,0 +1,12 @@
+titre: Lire un fichier
+titre_en: Read a file
+niveau: 1
+partie: Le clavier
+partie_en: The keyboard
+consigne: Un seul fichier t'attend ici. Affiche ce qu'il contient : le drapeau est dedans.
+consigne_en: A single file is waiting here. Display what it contains: the flag is inside.
+indice: cat affiche le contenu d'un fichier.
+indice_en: cat displays the content of a file.
+lieu: outil
+notion: shell/lire-un-fichier
+empreinte: 9e17cf40b1a326b1bcb0f8f9daf403a6b7c229386aa34d4da40dd6a743b0016c

@@ -1,0 +1,16 @@
+titre: Il a fini par entrer
+titre_en: They finally got in
+niveau: 2
+partie: L'alerte
+partie_en: The alert
+consigne: connexions.log montre les essais de mot de passe. Une adresse a raté des dizaines de fois sur plusieurs comptes, puis a réussi. Sur quel compte ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: connexions.log shows the password attempts. One address failed dozens of times on several accounts, then succeeded. On which account?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Compte d'abord les échecs par adresse.
+indice: Cherche ensuite les réussites de cette adresse seulement.
+indice_en: First count the failures per address.
+indice_en: Then look for the successes of that address only.
+notion: shell/chercher-un-mot
+notion: linux/journaux
+empreinte: 074b74bda8e891b416d052e998e74c1379a7578e77980380c3cda2e76246fbe0

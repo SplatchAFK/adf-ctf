@@ -1,0 +1,15 @@
+titre: Au bout du couloir
+titre_en: At the end of the corridor
+niveau: 1
+partie: Le clavier
+partie_en: The keyboard
+consigne: Quatre chemins, un seul mène au coffre. Déplace-toi de dossier en dossier et lis les panneaux.
+consigne_en: Four ways, only one leads to the chest. Move from folder to folder and read the signs.
+indice: cd entre dans un dossier, ls montre ce qu'il contient, cat lit un fichier.
+indice: Lis les quatre panneaux : un seul ne dit pas « cul-de-sac ».
+indice_en: cd enters a folder, ls shows what it contains, cat reads a file.
+indice_en: Read the four signs: only one does not say « dead end ».
+lieu: outil
+notion: shell/changer-de-dossier
+notion: shell/ou-suis-je
+empreinte: 25ba2bb0794a9d8058ac8473989343f173e3f8b7b27d4a125e52b3a87b4bc5cd

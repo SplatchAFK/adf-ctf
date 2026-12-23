@@ -1,0 +1,16 @@
+titre: Deux nombres premiers
+titre_en: Two prime numbers
+niveau: 4
+partie: L'encre invisible
+partie_en: The invisible ink
+consigne: RSA repose sur un produit de deux nombres premiers que personne ne sait retrouver. L'auteur a choisi les siens bien trop petits.
+consigne: publique.txt donne n et e. message.txt contient des blocs : chaque bloc est m puissance e, modulo n, où m est trois octets du message lus comme un seul nombre.
+consigne_en: RSA relies on a product of two primes that nobody can split. The author chose them far too small.
+consigne_en: publique.txt gives n and e. message.txt holds blocks: each block is m to the power e, modulo n, where m is three bytes of the message read as one number.
+indice: Cherche un diviseur de n : essaie tous les impairs jusqu'à sa racine carrée.
+indice: Avec p et q, d = pow(e, -1, (p - 1) * (q - 1)). Puis m = pow(bloc, d, n).
+indice_en: Look for a divisor of n: try every odd number up to its square root.
+indice_en: With p and q, d = pow(e, -1, (p - 1) * (q - 1)). Then m = pow(block, d, n).
+notion: cyber/chiffrement
+notion: python/fonctions
+empreinte: cca2d7cd605fb4272a21e442fd921a8e066189df9ec939dde8a0ff02f53e0615

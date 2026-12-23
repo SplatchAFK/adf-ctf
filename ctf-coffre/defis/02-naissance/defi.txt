@@ -1,0 +1,12 @@
+titre: La date de naissance
+titre_en: The birth date
+niveau: 2
+partie: Le hall
+partie_en: The hall
+consigne: Le directeur utilisait sa date de naissance, écrite jour, mois, année sans rien entre : 05031962 pour le 5 mars 1962. On sait seulement qu'il est né entre 1930 et 1979.
+consigne_en: The director used his birth date, written day, month, year with nothing between: 05031962 for 5 March 1962. We only know he was born between 1930 and 1979.
+indice: Ça ne fait que 18 000 dates environ. datetime sait passer d'un jour au suivant.
+indice_en: That is only about 18,000 dates. datetime can move from one day to the next.
+notion: mots-de-passe/mot-de-passe-fort
+notion: python/boucles
+empreinte: a2b443fe7a4b1e6abef3dfe2c457b93d410b87328a5bc04a89e36b050b1d5c6b

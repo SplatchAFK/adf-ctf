@@ -1,0 +1,18 @@
+titre: Le plus court chemin
+titre_en: The shortest way
+niveau: 3
+partie: Les couloirs
+partie_en: The corridors
+consigne: labyrinthe.txt fait 101 cases de côté. Tu pars de D et tu vas vers A, d'une case à la fois, en haut, en bas, à gauche ou à droite. Les # sont des murs.
+consigne: Combien de pas au minimum ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: labyrinthe.txt is 101 squares wide. You start at D and go to A, one square at a time, up, down, left or right. The # are walls.
+consigne_en: What is the smallest number of steps?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Avance comme une tache d'eau : d'abord toutes les cases à 1 pas, puis toutes celles à 2 pas.
+indice: Garde une file d'attente, et ne visite jamais deux fois la même case.
+indice_en: Move like a water stain: first all the squares 1 step away, then all those 2 steps away.
+indice_en: Keep a queue, and never visit the same square twice.
+notion: algorithmes/graphes
+notion: algorithmes/piles-files
+empreinte: 1c20df97e5886e9b8a2d11d2bf16bee2ca010bc05afc62814425564956a16f23

@@ -1,0 +1,15 @@
+titre: L'étage au-dessus
+titre_en: One floor up
+niveau: 3
+partie: La réserve
+partie_en: The back room
+consigne: /lire?page=accueil.txt affiche un fichier du dossier public. Le drapeau est dans prive/drapeau.txt, juste à côté du dossier public.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: /lire?page=accueil.txt shows a file from the public folder. The flag is in prive/drapeau.txt, right next to the public folder.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: Dans un chemin, deux points veulent dire « le dossier au-dessus ».
+indice: Le site enlève « ../ » une seule fois. Que reste-t-il de « ....// » après son passage ?
+indice_en: In a path, two dots mean « the folder above ».
+indice_en: The site removes « ../ » only once. What is left of « ....// » after that?
+notion: failles-web/fichiers
+empreinte: 10252667ab5703c1f3afc9fa921459c86bf334ab79d8c790892839b725945c38

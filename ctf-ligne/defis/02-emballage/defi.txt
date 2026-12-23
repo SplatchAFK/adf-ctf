@@ -1,0 +1,13 @@
+titre: Un emballage n'est pas un coffre
+titre_en: A wrapper is not a safe
+niveau: 1
+partie: L'écoute
+partie_en: Listening
+consigne: Cette fois, le mot de passe est dans un en-tête Authorization, et il a l'air illisible. Il est seulement emballé en base64 : personne n'a besoin de clé pour l'ouvrir.
+consigne: python3 paquets.py capture.pcap affiche la capture ligne par ligne. Wireshark et tcpdump savent aussi l'ouvrir.
+consigne_en: This time the password is in an Authorization header, and it looks unreadable. It is only wrapped in base64: nobody needs a key to open it.
+consigne_en: python3 paquets.py capture.pcap prints the capture line by line. Wireshark and tcpdump can open it too.
+indice: base64 -d déballe le texte.
+indice_en: base64 -d unwraps the text.
+notion: reseau/http
+empreinte: 3ee5cbc60ee3c51031736835f332d69dc999e4715c181317e039e4860d712dce

@@ -1,0 +1,14 @@
+titre: La radio du phare
+titre_en: The lighthouse radio
+niveau: 2
+partie: La radio
+partie_en: The radio
+consigne: message.txt a été capté par la radio. Chaque lettre a été remplacée par une autre, toujours décalée du même nombre de places dans l'alphabet. Trouve le décalage : tu sais à quoi ressemble un drapeau.
+consigne_en: message.txt was picked up by the radio. Each letter was replaced by another one, always shifted by the same number of places in the alphabet. Find the shift: you know what a flag looks like.
+indice: Cherche un mot de la forme xxxx_xxx_xxxx{ : ce sont les mots flag, des et fous.
+indice: f est devenu m : compte le nombre de lettres entre les deux, puis reviens en arrière avec tr.
+indice_en: Look for a word shaped like xxxx_xxx_xxxx{: it is flag, des and fous.
+indice_en: f became m: count the letters between them, then go back with tr.
+notion: shell/extraire-et-remplacer
+notion: shell/tube
+empreinte: c4cda7712f872b1bf4386e6e8e2bacf2fd0cde8e7ea29609d77ea5d75afd0c41

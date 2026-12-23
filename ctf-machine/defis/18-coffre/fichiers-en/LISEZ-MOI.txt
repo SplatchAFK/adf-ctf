@@ -1,0 +1,2 @@
+To build the safe: cc -std=c17 coffre.c -o coffre
+Then try a code: ./coffre 1234

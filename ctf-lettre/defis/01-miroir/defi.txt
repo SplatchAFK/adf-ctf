@@ -1,0 +1,13 @@
+titre: L'alphabet dans le miroir
+titre_en: The alphabet in the mirror
+niveau: 1
+partie: L'enveloppe
+partie_en: The envelope
+consigne: Sur l'enveloppe, l'alphabet a été retourné comme dans un miroir : a est devenu z, b est devenu y, et ainsi de suite. Les chiffres et les signes n'ont pas bougé.
+consigne_en: On the envelope the alphabet was flipped like in a mirror: a became z, b became y, and so on. Digits and signs did not move.
+indice: La même opération, faite deux fois, redonne le message.
+indice: tr remplace une liste de lettres par une autre liste.
+indice_en: The same operation, done twice, gives the message back.
+indice_en: tr replaces a list of letters with another list.
+notion: shell/extraire-et-remplacer
+empreinte: 70bc5df78f1430ca5b40d9de48fd15e24830bddeaa3570654188cb31daf4671b

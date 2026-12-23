@@ -1,0 +1,6 @@
+id: ctf-serveur
+genre: ctf
+nom: Nuit blanche au serveur
+description: À 3 h du matin, quelqu'un est entré dans le serveur. Lis les journaux, compare les fichiers et reconstruis la nuit, question après question.
+version: 0.1.0
+base: 0.1.0

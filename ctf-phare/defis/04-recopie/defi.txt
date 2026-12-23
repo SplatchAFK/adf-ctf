@@ -1,0 +1,16 @@
+titre: Le journal mal recopié
+titre_en: The badly copied log
+niveau: 2
+partie: L'escalier
+partie_en: The stairs
+consigne: Le gardien a recopié son journal de bord. La copie a presque l'air identique, mais certaines lettres ont changé.
+consigne: Lis, dans l'ordre, ce que ces lettres écrivent dans copie.txt.
+consigne_en: The keeper copied the log book. The copy looks almost identical, but a few letters changed.
+consigne_en: Read, in order, what these letters spell in copie.txt.
+indice: diff montre les lignes qui changent, cmp montre les octets qui changent.
+indice: cmp -l donne la place et les deux octets, écrits en base 8.
+indice_en: diff shows the lines that change, cmp shows the bytes that change.
+indice_en: cmp -l gives the position and both bytes, written in base 8.
+notion: shell/tube
+notion: shell/extraire-et-remplacer
+empreinte: c77f3e65fe3b75c83633f66d351588a7ce53e488bcacd681cd0036f3212274d8

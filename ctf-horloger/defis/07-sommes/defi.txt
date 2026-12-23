@@ -1,0 +1,13 @@
+titre: Les sommes de deux voisins
+titre_en: Sums of two neighbours
+niveau: 4
+partie: Le mécanisme
+partie_en: The mechanism
+consigne: La montre n'a nulle part les signes de ton mot. Elle garde seulement la somme de chaque signe avec le suivant, et le tout premier signe, masqué.
+consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d'emploi de la machine est fourni.
+consigne_en: The watch does not hold the signs of your word anywhere. It only keeps the sum of each sign with the next one, and the very first sign, masked.
+consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
+indice: Une fois le premier signe trouvé, chaque somme donne le suivant.
+indice_en: Once the first sign is found, each sum gives the next one.
+notion: c/tableau-parcourir
+empreinte: f9e972badb05373f407588f7fc80839f17877985bdf23661c34f6f37a0bba7d6

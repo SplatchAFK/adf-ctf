@@ -1,0 +1,16 @@
+titre: Qui a lancé qui
+titre_en: Who started whom
+niveau: 3
+partie: L'enquête
+partie_en: The investigation
+consigne: processus.txt liste les programmes en cours : numéro, numéro du parent, nom. Le programme mineur use tout le processeur, et il revient dès qu'on l'arrête.
+consigne: Remonte de parent en parent. Quel programme, lancé directement par le numéro 1, est à l'origine de tout ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: processus.txt lists the running programs: number, parent's number, name. The program mineur eats all the processor, and it comes back as soon as you stop it.
+consigne_en: Go up from parent to parent. Which program, started directly by number 1, is behind it all?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Cherche la ligne dont la première colonne est le parent, et recommence.
+indice_en: Find the line whose first column is the parent, and start again.
+notion: processus/parents-enfants
+notion: shell/boucles
+empreinte: 842e414a034920c0f791aafff1cf3f67556b927824451ff4b078e710422fc365

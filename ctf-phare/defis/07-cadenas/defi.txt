@@ -1,0 +1,14 @@
+titre: Le cadenas à compteur
+titre_en: The counting padlock
+niveau: 3
+partie: La lanterne
+partie_en: The lantern
+consigne: cadenas.sh demande un code entre 0 et 20000. Lis-le : il ne contient pas le code, seulement le calcul qui le vérifie. Trouve le code, avec une boucle ou avec ta tête, et le cadenas affichera le drapeau.
+consigne_en: cadenas.sh asks for a code between 0 and 20000. Read it: it does not contain the code, only the calculation that checks it. Find the code, with a loop or with your head, and the padlock will print the flag.
+indice: Tu peux recopier le calcul dans ta propre boucle : elle ira bien plus vite qu'en relançant le programme.
+indice: for i in $(seq 0 20000); do ... done
+indice_en: You can copy the calculation into your own loop: it will be much faster than running the program again and again.
+indice_en: for i in $(seq 0 20000); do ... done
+notion: shell/boucles
+notion: shell/premier-script
+empreinte: 933fda8b7cb02a7cb2b9b82b470b36844c373bdea79dfcb585a9bb5fc9d171e4

@@ -1,0 +1,14 @@
+titre: Un de trop
+titre_en: One too many
+niveau: 2
+partie: Le moteur
+partie_en: The engine
+consigne: message.c compile sans erreur, mais son message est illisible. Deux fautes de logique s'y cachent.
+consigne_en: message.c compiles without errors, but its message is unreadable. Two logic mistakes hide in it.
+indice: En C, 1 / 2 entre deux nombres entiers vaut 0.
+indice: La première case d'un tableau porte le numéro 0.
+indice_en: In C, 1 / 2 between two integers is 0.
+indice_en: The first cell of an array has number 0.
+notion: c/erreur-unite
+notion: c/tableau-parcourir
+empreinte: eedc577499923c071118a825bca2fc0d46c766555ceab0198d1c91ca60903990

@@ -1,0 +1,18 @@
+titre: Le sac trop petit
+titre_en: The bag that is too small
+niveau: 4
+partie: Le centre
+partie_en: The centre
+consigne: Ton sac porte 500 kilos, pas un de plus. objets.txt donne 80 objets : nom, poids, valeur. Chaque objet ne peut être pris qu'une fois.
+consigne: Quelle est la plus grande valeur que tu peux emporter ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: Your bag carries 500 kilos, not one more. objets.txt gives 80 objects: name, weight, value. Each object can be taken only once.
+consigne_en: What is the highest value you can carry?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Prendre toujours l'objet au meilleur rapport ne donne pas toujours la bonne réponse.
+indice: Garde un tableau : la meilleure valeur pour chaque poids de 0 à 500. Mets-le à jour objet après objet, du plus lourd au plus léger.
+indice_en: Always taking the object with the best ratio does not always give the right answer.
+indice_en: Keep a table: the best value for each weight from 0 to 500. Update it object after object, from the heaviest to the lightest.
+notion: algorithmes/programmation-dynamique
+notion: python/listes
+empreinte: 5d0cc0c1b7c960def6ad913cb1913961e949d15ad8a6d07de266035305757cf4

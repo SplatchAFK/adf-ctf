@@ -1,0 +1,16 @@
+titre: La serrure trop courte
+titre_en: The lock that is too short
+niveau: 3
+partie: La serrure
+partie_en: The lock
+consigne: La serrure garde ton nom et ton droit d'accès dans la même fiche, côte à côte. Le nom a 8 places. Que se passe-t-il s'il en prend 9 ?
+consigne: Ne change pas le programme.
+consigne_en: The lock keeps your name and your access right in the same record, side by side. The name has 8 places. What happens if it takes 9?
+consigne_en: Do not change the program.
+indice: Le neuvième signe de ton nom tombe dans la case du droit d'accès.
+indice: Lis le programme : quelle lettre faut-il dans cette case ?
+indice_en: The ninth sign of your name falls into the access right cell.
+indice_en: Read the program: which letter does it need in that cell?
+notion: c/taille-tableau
+notion: c/tableau-parcourir
+empreinte: ad54fbcd6f609ccea738a7d5b21d071d46285e7f41f85cd9d7cdc0a0faba42b6

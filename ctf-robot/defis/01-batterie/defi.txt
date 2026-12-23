@@ -1,0 +1,18 @@
+titre: La batterie à plat
+titre_en: The flat battery
+niveau: 2
+partie: Les bras
+partie_en: The arms
+consigne: Le robot range ton nom et l'état de sa batterie dans la même mémoire, l'un après l'autre. La batterie vaut 0, et il en faudrait exactement 20555.
+consigne: Le nom a 12 places. Personne ne vérifie que tu t'y tiens.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: The robot keeps your name and the state of its battery in the same memory, one after the other. The battery is at 0, and it needs exactly 20555.
+consigne_en: The name has 12 places. Nobody checks that you stay inside.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Ce qui dépasse du nom tombe dans la batterie.
+indice: 20555 s'écrit avec deux octets : 20555 = 80 * 256 + 75. Regarde dans quel ordre le programme les lit, et quelles lettres portent ces numéros.
+indice_en: What overflows from the name falls into the battery.
+indice_en: 20555 is written with two bytes: 20555 = 80 * 256 + 75. Look at the order in which the program reads them, and which letters have these numbers.
+notion: c/taille-tableau
+notion: c/caractere-nombre
+empreinte: 7e635603d0cc79dc39daf2cc796fb989fb2d146d10af4b0bd3f43a1ba449c57a

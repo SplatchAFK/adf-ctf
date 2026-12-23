@@ -1,0 +1,13 @@
+titre: Dis bonsoir
+titre_en: Say good evening
+niveau: 2
+partie: Les profondeurs
+partie_en: The deep
+consigne: Ce serveur suit un petit protocole, comme tous les serveurs. Il te dit lui-même ce qu'il attend, une ligne après l'autre. nc te permet de lui parler à la main.
+consigne: Lance python3 serveur.py dans un terminal, et parle-lui depuis un autre, sur le port 9042. Règle : ne lis pas serveur.py.
+consigne_en: This server follows a small protocol, like all servers. It tells you what it expects, one line after the other. nc lets you talk to it by hand.
+consigne_en: Run python3 serveur.py in one terminal, and talk to it from another one, on port 9042. Rule: do not read serveur.py.
+indice: nc localhost 9042, puis écris et valide avec Entrée.
+indice_en: nc localhost 9042, then type and press Enter.
+notion: reseau/ports-tcp-udp
+empreinte: dd25b3846de7d1bbeeae8cfe6a9165ecc98237e2ca6f7795eccc110b53f2b340

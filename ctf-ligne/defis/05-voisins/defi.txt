@@ -1,0 +1,15 @@
+titre: Qui est mon voisin ?
+titre_en: Who is my neighbour?
+niveau: 2
+partie: Les profondeurs
+partie_en: The deep
+consigne: machines.txt donne 500 machines avec leur adresse. Le câble arrive dans le réseau 172.20.76.0/22.
+consigne: Combien de machines de la liste sont dans ce réseau ? Donne le nombre à repondre.py.
+consigne_en: machines.txt gives 500 machines with their address. The cable reaches the network 172.20.76.0/22.
+consigne_en: How many machines of the list are in this network? Give the number to repondre.py.
+indice: /22 veut dire que les 22 premiers bits sont fixes. Il en reste 10 qui bougent.
+indice: De 172.20.76.0 à 172.20.79.255.
+indice_en: /22 means the first 22 bits are fixed. 10 are left to move.
+indice_en: From 172.20.76.0 to 172.20.79.255.
+notion: reseau/adresse-ip
+empreinte: 47bb67f609fff0fbe283805ad57ef6b545e55bdd4313feb951a40d7eb4982c86

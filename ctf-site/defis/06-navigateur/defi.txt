@@ -1,0 +1,16 @@
+titre: Réservé aux vieux navigateurs
+titre_en: Old browsers only
+niveau: 2
+partie: Le comptoir
+partie_en: The counter
+consigne: Ce site n'accepte que le navigateur Phare/1.0, et seulement si tu arrives depuis la page http://phare.example/. Ton navigateur annonce tout ça lui-même, dans les en-têtes de sa demande.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: This site only accepts the browser Phare/1.0, and only if you come from the page http://phare.example/. Your browser announces all this itself, in the headers of its request.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: Les deux en-têtes s'appellent User-Agent et Referer.
+indice: curl -A change le premier, curl -e le second.
+indice_en: The two headers are called User-Agent and Referer.
+indice_en: curl -A changes the first one, curl -e the second.
+notion: reseau/http
+notion: failles-web/lire-requete
+empreinte: e756ee660b5bdd6cac837dcf2a3893b01991d127c6386d9c727d7ce380263500

@@ -1,0 +1,13 @@
+titre: Le damier
+titre_en: The checkerboard
+niveau: 1
+partie: L'enveloppe
+partie_en: The envelope
+consigne: Chaque signe est remplacé par sa place dans grille.txt : d'abord la ligne, puis la colonne, de 1 à 6. 23 veut dire ligne 2, colonne 3.
+consigne: Le message se termine par les 14 signes du drapeau.
+consigne_en: Each sign is replaced by its place in grille.txt: first the row, then the column, from 1 to 6. 23 means row 2, column 3.
+consigne_en: The message ends with the 14 signs of the flag.
+indice: Range la grille dans une liste de six lignes, et lis les nombres deux chiffres à la fois.
+indice_en: Store the grid as a list of six rows, and read the numbers two digits at a time.
+notion: python/listes
+empreinte: a5f181b71a0b878937b396641dc5d9166802cbc44e07037939502cfc917d004b

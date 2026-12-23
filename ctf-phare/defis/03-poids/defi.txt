@@ -1,0 +1,13 @@
+titre: Le poids du secret
+titre_en: The weight of a secret
+niveau: 1
+partie: Le quai
+partie_en: The dock
+consigne: Le dossier caisses contient 120 fichiers, et chacun prétend contenir le drapeau. Un seul dit vrai : celui qui pèse exactement 1033 octets.
+consigne_en: The caisses folder holds 120 files, and each claims to hold the flag. Only one tells the truth: the one that weighs exactly 1033 bytes.
+indice: find sait chercher par nom, mais aussi par taille.
+indice: Avec -size, la lettre c veut dire octets.
+indice_en: find can search by name, but also by size.
+indice_en: With -size, the letter c means bytes.
+notion: shell/trouver-un-fichier
+empreinte: 2804083fbfc593bc795ab755a97286d54615b12aa35ae03c48faf4dca08a2156

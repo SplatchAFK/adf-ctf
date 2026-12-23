@@ -1,0 +1,11 @@
+titre: Le modèle d'écriture
+titre_en: The writing sample
+niveau: 2
+partie: La cire
+partie_en: The wax
+consigne: Chaque lettre a été remplacée par une autre, au hasard, toujours la même. L'auteur a fait une erreur : la première phrase du message est aussi écrite en clair dans modele.txt, et elle contient les 26 lettres.
+consigne_en: Each letter was replaced by another one, at random, always the same. The author made a mistake: the first sentence of the message is also written in clear in modele.txt, and it contains all 26 letters.
+indice: Pose les deux phrases l'une sous l'autre : tu obtiens le dictionnaire complet.
+indice_en: Put the two sentences one above the other: you get the whole dictionary.
+notion: python/dictionnaires
+empreinte: 200a0f7a25eb7b41d4263a550b82dbf1839dc3af6fe0427036b85504732b83cf

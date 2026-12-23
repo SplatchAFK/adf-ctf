@@ -1,0 +1,15 @@
+titre: Le biscuit
+titre_en: The cookie
+niveau: 2
+partie: L'entrée
+partie_en: The entrance
+consigne: Le site te reconnaît comme simple visiteur. Mais comment le sait-il ? Il te l'a écrit dans un cookie, et ce cookie est chez toi.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: The site knows you are a simple visitor. But how does it know? It wrote it in a cookie, and that cookie is on your side.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: F12, onglet Stockage ou Application, montre les cookies et permet de les changer.
+indice: curl sait aussi en envoyer : curl -b 'nom=valeur' http://localhost:8042
+indice_en: F12, the Storage or Application tab, shows the cookies and lets you change them.
+indice_en: curl can send them too: curl -b 'name=value' http://localhost:8042
+notion: failles-web/sessions
+empreinte: aa7b8c6ce7fd8eb2f725fbf64a7f224e69d32c61562cc20419387a634e83e45f

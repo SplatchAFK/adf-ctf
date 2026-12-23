@@ -1,0 +1,14 @@
+titre: Exactement dix-sept
+titre_en: Exactly seventeen
+niveau: 2
+partie: Les rayons
+partie_en: The shelves
+consigne: Chaque livre est rangé dans une salle. Une seule salle contient exactement 17 livres. Le drapeau est flag_des_fous{nom de la salle}.
+consigne: python3 demander.py "SELECT ..." pose ta question à bibliotheque.db.
+consigne_en: Each book is stored in a room. Only one room holds exactly 17 books. The flag is flag_des_fous{name of the room}.
+consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
+indice: GROUP BY salle fait un paquet par salle, COUNT(*) compte chaque paquet.
+indice: Une condition sur un paquet s'écrit avec HAVING, pas avec WHERE.
+indice_en: GROUP BY salle makes one group per room, COUNT(*) counts each group.
+indice_en: A condition on a group is written with HAVING, not WHERE.
+empreinte: d2b505095d8fb6d8c2b1f96eee1179a1755cb0d3e329059b6a848cbaaef4bc0f

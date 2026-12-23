@@ -1,0 +1,14 @@
+titre: Une empreinte faite maison
+titre_en: A homemade fingerprint
+niveau: 3
+partie: Le couloir des coffres
+partie_en: The vault corridor
+consigne: Le serrurier a inventé sa propre empreinte, dans coffre.py. Le vrai mot de passe est inconnu, mais ce n'est pas grave : il te suffit d'un mot, n'importe lequel, qui donne la même empreinte.
+consigne_en: The locksmith invented a homemade fingerprint, in coffre.py. The real password is unknown, but it does not matter: any word that gives the same fingerprint will do.
+indice: Tu n'as pas besoin de comprendre la formule : essaie un mot, puis un autre, et regarde le résultat.
+indice: Il n'y a que 10007 empreintes possibles. Essaie tous les mots de quatre lettres : tu tomberas vite dessus.
+indice_en: You do not need to understand the formula: try a word, then another one, and look at the result.
+indice_en: There are only 10007 possible fingerprints. Try every four-letter word: you will soon hit the right one.
+notion: mots-de-passe/hachage
+notion: algorithmes/tables-hachage
+empreinte: 739d01ea4837ec98d111e026e38c2c863c4644c7719ab1a0c5437e5c3841a9bb

@@ -1,0 +1,17 @@
+titre: Le prochain rendez-vous
+titre_en: The next appointment
+niveau: 3
+partie: L'enquête
+partie_en: The investigation
+consigne: L'intrus a laissé une tâche planifiée, écrite dans taches.txt au format de cron. Nous sommes le lundi 16 février 2026, à midi. Quand le programme .relais se lancera-t-il la prochaine fois ?
+consigne: Écris la date ainsi : 2026-02-16 12:00
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: The intruder left a scheduled task, written in taches.txt in cron format. It is Monday 16 February 2026, noon. When will the program .relais start next?
+consigne_en: Write the date like this: 2026-02-16 12:00
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Les cinq colonnes : minute, heure, jour du mois, mois, jour de la semaine (0 est dimanche).
+indice: Une étoile veut dire « tous ». */20 veut dire toutes les 20 minutes.
+indice_en: The five columns: minute, hour, day of month, month, day of week (0 is Sunday).
+indice_en: A star means « all ». */20 means every 20 minutes.
+notion: linux/taches-planifiees
+empreinte: 52bacd6a8f9fe9e1078ca7f55fa76faa946099a12c2e08837fec85bcba558e24

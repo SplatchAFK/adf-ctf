@@ -1,0 +1,13 @@
+titre: Le masque
+titre_en: The mask
+niveau: 2
+partie: La vitrine
+partie_en: The window
+consigne: Un OU exclusif, et une clé cachée au milieu du programme.
+consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d'emploi de la machine est fourni.
+consigne_en: An exclusive or, and a key hidden in the middle of the program.
+consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
+indice: Le même OU exclusif, fait deux fois, redonne la valeur de départ.
+indice_en: The same exclusive or, done twice, gives the starting value back.
+notion: c/hexadecimal-binaire
+empreinte: f12a11ae408eb78d83f0444456f42a1ae2379f2a49d86d5b81251aeee876fade

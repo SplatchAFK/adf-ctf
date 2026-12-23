@@ -1,0 +1,13 @@
+titre: La saison
+titre_en: The season
+niveau: 2
+partie: Le moteur
+partie_en: The engine
+consigne: porte.sh s'ouvre si une variable nommée SAISON vaut hiver. L'écrire dans ton terminal ne suffit pas : elle doit passer au programme.
+consigne_en: porte.sh opens if a variable named SAISON is hiver. Writing it in your terminal is not enough: it must reach the program.
+indice: export transmet une variable aux programmes que tu lances.
+indice: Tu peux aussi l'écrire juste devant la commande : NOM=valeur commande
+indice_en: export passes a variable to the programs you run.
+indice_en: You can also write it right before the command: NAME=value command
+notion: shell/variables
+empreinte: 2349324e6d8fa9824900f650dc0a5e2fdbcf14cd118b3f0de1c489da2b0515fc

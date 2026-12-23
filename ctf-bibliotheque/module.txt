@@ -1,0 +1,6 @@
+id: ctf-bibliotheque
+genre: ctf
+nom: La bibliothèque la nuit
+description: Des milliers de livres, d'emprunts et de lecteurs dans une base de données. Pose les bonnes questions en SQL, jusqu'à faire parler ce qui a été effacé.
+version: 0.1.0
+base: 0.1.0

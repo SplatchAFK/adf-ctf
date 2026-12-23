@@ -1,0 +1,16 @@
+titre: Le tiroir moins un
+titre_en: Drawer minus one
+niveau: 2
+partie: Les bras
+partie_en: The arms
+consigne: Le robot a huit tiroirs, numérotés de 0 à 7, et refuse poliment les numéros trop grands. Juste avant ses tiroirs, il garde son mode secret.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: The robot has eight drawers, numbered 0 to 7, and politely refuses numbers that are too big. Right before its drawers, it keeps its secret mode.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Trop grand, c'est vérifié. Et trop petit ?
+indice: Le mode est une case avant le tiroir 0 : quel est son numéro ?
+indice_en: Too big is checked. What about too small?
+indice_en: The mode is one cell before drawer 0: what is its number?
+notion: c/tableau-parcourir
+notion: c/adresse-variable
+empreinte: 4f70d4154e9615f852fe31cc1e917f5887c1c2204ca0e50e0787e02fc8f0ecba

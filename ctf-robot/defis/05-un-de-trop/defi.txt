@@ -1,0 +1,14 @@
+titre: Un zéro de trop
+titre_en: One zero too many
+niveau: 3
+partie: La tête
+partie_en: The head
+consigne: Cette fois, le robot compte bien : jamais plus de 10 signes. Puis il ajoute le zéro final, comme il faut. Sa serrure est fermée tant que le verrou n'est pas à 0.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: This time the robot counts properly: never more than 10 signs. Then it adds the final zero, as it should. Its lock stays closed as long as the bolt is not at 0.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: 10 signes plus un zéro : combien de places faut-il ?
+indice_en: 10 signs plus a zero: how many places does that take?
+notion: c/zero-final
+notion: c/erreur-unite
+empreinte: b531ef21c82ae6702c57f8ef0030ad4af2467e4b3406ba40b598031468bc9d54

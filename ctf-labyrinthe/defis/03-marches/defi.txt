@@ -1,0 +1,18 @@
+titre: L'escalier abîmé
+titre_en: The broken stairs
+niveau: 2
+partie: Les premières salles
+partie_en: The first rooms
+consigne: Un escalier a 60 marches. Tu montes de 1, 2 ou 3 marches à la fois, sans jamais poser le pied sur une marche cassée. Les marches cassées sont dans cassees.txt.
+consigne: Combien y a-t-il de façons d'arriver pile sur la marche 60 ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: A staircase has 60 steps. You climb 1, 2 or 3 steps at a time, and never put your foot on a broken one. The broken steps are in cassees.txt.
+consigne_en: How many ways are there to land exactly on step 60?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Pour arriver sur une marche, tu viens forcément d'une des trois précédentes.
+indice: Compte marche après marche en gardant les résultats : n'explore pas tous les chemins un par un.
+indice_en: To reach a step, you must come from one of the three before it.
+indice_en: Count step after step and keep the results: do not explore every path one by one.
+notion: algorithmes/programmation-dynamique
+notion: python/listes
+empreinte: 4a3a87d2893bf971724d5da7f7aea7bd0e3be02041524494fb472a5089f1affd

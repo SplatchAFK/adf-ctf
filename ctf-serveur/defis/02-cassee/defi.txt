@@ -1,0 +1,16 @@
+titre: La page qui tombe
+titre_en: The page that falls over
+niveau: 1
+partie: L'alerte
+partie_en: The alert
+consigne: Le code 500 veut dire que le serveur s'est trompé tout seul. Quelle page a donné le plus d'erreurs 500 ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: Code 500 means the server failed on its own. Which page gave the most 500 errors?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Garde d'abord les lignes avec le code 500, et regarde bien : 500 peut aussi être une taille.
+indice: awk '$9 == 500 { print $7 }'
+indice_en: First keep the lines with code 500, and look closely: 500 can also be a size.
+indice_en: awk '$9 == 500 { print $7 }'
+notion: shell/extraire-et-remplacer
+notion: shell/tube
+empreinte: 2267f7a7100c4f60e7c0ba1e59fac181d75cd256e96656aca30db92dd2df51e8

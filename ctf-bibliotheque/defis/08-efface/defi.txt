@@ -1,0 +1,16 @@
+titre: Les lignes effacées
+titre_en: The deleted rows
+niveau: 3
+partie: La réserve
+partie_en: The archive
+consigne: La table notes est vide : quelqu'un a tout effacé juste avant de partir. Mais effacer une ligne ne nettoie pas forcément le fichier.
+consigne: Cherche ailleurs que dans SQL.
+consigne: python3 demander.py "SELECT ..." pose ta question à bibliotheque.db.
+consigne_en: The notes table is empty: someone deleted everything right before leaving. But deleting a row does not always clean the file.
+consigne_en: Look somewhere else than SQL.
+consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
+indice: Une base SQLite est un simple fichier. strings en montre tous les textes.
+indice: Le texte est retourné, comme lu dans un miroir. La commande rev retourne une ligne.
+indice_en: A SQLite database is a simple file. strings shows all its texts.
+indice_en: The text is reversed, as if read in a mirror. The rev command reverses a line.
+empreinte: fb3027faa46e41ffc8c7cdf2764489cee5f9eb2e42a8d80676fe1282b89858fd

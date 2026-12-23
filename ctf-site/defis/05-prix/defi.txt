@@ -1,0 +1,15 @@
+titre: Le prix est dans la page
+titre_en: The price is in the page
+niveau: 2
+partie: Le comptoir
+partie_en: The counter
+consigne: Cette lampe coûte 900 pièces, et tu en as 10. Le formulaire envoie le prix avec la commande, et le serveur le croit.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: This lamp costs 900 coins, and you have 10. The form sends the price with the order, and the server trusts it.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: Le prix est dans un champ caché du formulaire : regarde le code de la page.
+indice: F12 te laisse changer la page avant d'envoyer. curl -d 'article=lampe&prix=1' marche aussi.
+indice_en: The price is in a hidden field of the form: look at the code of the page.
+indice_en: F12 lets you change the page before sending. curl -d 'article=lampe&prix=1' works too.
+notion: failles-web/lire-requete
+empreinte: 7319414866d311d02c42dd13dc5a5e5b876f4c50b17b79f2ceb31ef879bd805d

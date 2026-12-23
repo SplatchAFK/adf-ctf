@@ -1,0 +1,17 @@
+titre: Le guillemet de trop
+titre_en: One quote too many
+niveau: 3
+partie: La réserve
+partie_en: The back room
+consigne: Pour te connecter, il faut un nom et un mot de passe. Le site colle ce que tu écris au milieu d'une question posée à sa base de données. Et si ton texte changeait la question ?
+consigne: Connecte-toi en tant que gardien.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: To log in, you need a name and a password. The site glues what you write into the middle of a question asked to its database. What if your text changed the question?
+consigne_en: Log in as gardien.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: Essaie d'écrire une apostrophe : le message d'erreur montre la question.
+indice: Deux tirets, --, disent à la base d'ignorer la suite de la ligne.
+indice_en: Try writing a single quote: the error message shows the question.
+indice_en: Two dashes, --, tell the database to ignore the rest of the line.
+notion: failles-web/injection-sql
+empreinte: 27f629594d30320434af46f5672913f86b3c9b340b6157b0aca006ba0b0b16ea

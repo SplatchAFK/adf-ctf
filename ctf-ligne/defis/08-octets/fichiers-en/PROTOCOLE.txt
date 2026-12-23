@@ -1,0 +1,7 @@
+A message = size (2 bytes, strongest first), body, checksum (1 byte).
+The size is the one of the body only.
+The checksum is the sum of the bytes of the body, modulo 256.
+The first byte of the body is the kind:
+  1: the server sends back a message of kind 1 with the text « ici ».
+  2: followed by one byte, the piece number, from 1 to 5. The server answers with a message of kind 2 and the piece.
+  9: error, with an explanation.

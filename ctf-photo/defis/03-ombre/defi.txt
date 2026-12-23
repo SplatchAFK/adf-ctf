@@ -1,0 +1,15 @@
+titre: Presque noir
+titre_en: Almost black
+niveau: 2
+partie: Sur le comptoir
+partie_en: On the counter
+consigne: nuit.png a l'air entièrement noire. L'appareil, lui, a vu une différence d'un seul point sur 255, que ton œil ne voit pas.
+consigne: Trouve un moyen de la rendre visible.
+consigne_en: nuit.png looks completely black. But the camera saw a difference of a single point out of 255, which your eye cannot see.
+consigne_en: Find a way to make it visible.
+indice: Un éditeur d'images sait pousser la luminosité ou le contraste à fond.
+indice: Un petit programme peut aussi le faire. Avec le module Pillow : multiplie chaque pixel par 200.
+indice_en: An image editor can push brightness or contrast to the maximum.
+indice_en: A small program can do it too. With the Pillow module: multiply every pixel by 200.
+notion: c/caractere-nombre
+empreinte: c76c0605a512e55fec37d6c087a1747cb1881360986cc3211d3d48d69d1a3f07

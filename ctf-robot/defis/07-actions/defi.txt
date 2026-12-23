@@ -1,0 +1,16 @@
+titre: Le tableau des actions
+titre_en: The table of actions
+niveau: 4
+partie: Le cœur
+partie_en: The heart
+consigne: Le robot retient ton nom, puis le numéro de l'action à faire : 0 pour saluer, 1 pour dormir. L'action 2 existe aussi, mais rien dans le menu n'y mène.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: The robot remembers your name, then the number of the action to do: 0 to greet, 1 to sleep. Action 2 exists too, but nothing in the menu leads to it.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Le numéro de l'action est rangé juste après le nom, sous forme de signe.
+indice: Le programme enlève '0' au signe pour obtenir le numéro.
+indice_en: The number of the action is stored right after the name, as a sign.
+indice_en: The program subtracts '0' from the sign to get the number.
+notion: c/pointeur-fonction
+notion: c/taille-tableau
+empreinte: 67676be392addd1a011aa26252882d2a3624b8430299b57849ad40fc462e38a4

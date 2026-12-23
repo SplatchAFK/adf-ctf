@@ -1,0 +1,14 @@
+titre: Les poupées
+titre_en: The dolls
+niveau: 3
+partie: La radio
+partie_en: The radio
+consigne: Le fichier poupee en cache un autre, qui en cache un autre. Ouvre-les une par une jusqu'au drapeau.
+consigne_en: The file poupee hides another one, which hides another one. Open them one by one until the flag.
+indice: La commande file dit de quoi un fichier est fait.
+indice: Dans l'ordre : base64, gzip, tar, gzip.
+indice_en: The file command tells what a file is made of.
+indice_en: In order: base64, gzip, tar, gzip.
+notion: shell/archives
+notion: shell/tube
+empreinte: c27df57f94d94497666dc1fb2b825655beeabe44ec12279bf8179d427b8f40ef

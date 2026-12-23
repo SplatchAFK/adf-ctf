@@ -1,0 +1,13 @@
+titre: La barrière
+titre_en: The fence
+niveau: 2
+partie: L'enveloppe
+partie_en: The envelope
+consigne: Le message a été écrit en zigzag sur plusieurs lignes, comme le haut d'une barrière, puis recopié ligne après ligne. Tu ne sais pas combien il y avait de lignes, mais il y en avait moins de dix.
+consigne_en: The message was written in zigzag over several rows, like the top of a fence, then copied row after row. You do not know how many rows there were, but there were fewer than ten.
+indice: Écris les nombres 0, 1, 2... en zigzag : tu sauras d'où vient chaque signe.
+indice: Essaie chaque nombre de lignes, de 2 à 9. Un seul donne une phrase.
+indice_en: Write the numbers 0, 1, 2... in zigzag: you will know where each sign comes from.
+indice_en: Try each number of rows, from 2 to 9. Only one gives a sentence.
+notion: python/boucles
+empreinte: 2ed35b9779b50d29eb3cc6e22c6602c4235b773c94d87502cfd78e124e18af43

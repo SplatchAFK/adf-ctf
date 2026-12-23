@@ -1,0 +1,16 @@
+titre: La caisse ne tombe plus juste
+titre_en: The till no longer balances
+niveau: 3
+partie: Le moteur
+partie_en: The engine
+consigne: Soixante et un commits. Au début les prix étaient justes, à la fin ils sont faux. Trouve le premier commit qui a tout cassé : son nom de code est le drapeau.
+consigne: Attention, la liste a été refaite à la fin.
+consigne_en: Sixty-one commits. At first the prices were right, at the end they are wrong. Find the first commit that broke everything: its code name is the flag.
+consigne_en: Careful, the list was rebuilt at the end.
+indice: Pas besoin d'essayer les 61 : coupe en deux, à chaque fois.
+indice: git bisect le fait pour toi, et git bisect run sh verifier.sh le fait tout seul.
+indice_en: No need to try all 61: cut in half each time.
+indice_en: git bisect does it for you, and git bisect run sh verifier.sh does it alone.
+notion: git/lire-historique
+notion: git/revenir-en-arriere
+empreinte: 4ff2eee27731dbba3e3f2faf9bba8e056f6822ea339789691334afb26ce5e2a6

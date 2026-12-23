@@ -1,0 +1,20 @@
+The machine has 256 bytes of memory and registers, r0, r1, r2... that hold a number from 0 to 255.
+The program and its data share the same memory.
+
+fin                 stops the machine
+mettre r, n         r receives the number n
+copier r, s         r receives the value of s
+ajouter r, s        r receives r + s, modulo 256
+retirer r, s        r receives r - s, modulo 256
+ou-seul r, s        r receives r XOR s
+lire r              r receives the next sign of the given word, or 0 at the end
+ecrire r            prints the sign held in r
+comparer r, s       remembers whether r and s are equal
+sauter n            goes on at byte n
+si-egal n           goes on at byte n if the last comparison was equal
+si-different n      goes on at byte n if it was not
+charger r, s        r receives the memory byte number s
+ranger r, s         the memory byte number s receives r
+
+python3 machine.py montre.bin WORD       runs the watch
+python3 machine.py --lire montre.bin     shows its instructions

@@ -1,0 +1,6 @@
+id: ctf-labyrinthe
+genre: ctf
+nom: Le labyrinthe
+description: Neuf salles trop grandes pour être résolues à la main. Écris un petit programme pour chacune, dans le langage que tu veux.
+version: 0.1.0
+base: 0.1.0

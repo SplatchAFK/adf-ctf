@@ -1,0 +1,14 @@
+titre: Qui l'a emprunté ?
+titre_en: Who borrowed it?
+niveau: 2
+partie: Les rayons
+partie_en: The shelves
+consigne: Trois tables : livres, lecteurs et emprunts. La table emprunts ne contient que des numéros. Une seule personne habitant Brest a emprunté un livre du rayon glace le 14 février 2024.
+consigne: Le drapeau est flag_des_fous{carte de cette personne}.
+consigne: python3 demander.py "SELECT ..." pose ta question à bibliotheque.db.
+consigne_en: Three tables: livres, lecteurs and emprunts. The emprunts table only holds numbers. Only one person living in Brest borrowed a book from the shelf glace on 14 February 2024.
+consigne_en: The flag is flag_des_fous{card of that person}.
+consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
+indice: JOIN relie deux tables : emprunts JOIN lecteurs ON emprunts.lecteur = lecteurs.id
+indice_en: JOIN links two tables: emprunts JOIN lecteurs ON emprunts.lecteur = lecteurs.id
+empreinte: 6a65f721629cce08560aac0d8599e488c2a24d25d2ad55c38ebed9e9deb797bc

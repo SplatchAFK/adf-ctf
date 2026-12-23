@@ -1,0 +1,16 @@
+titre: La note qui commence par un tiret
+titre_en: The note that starts with a dash
+niveau: 1
+partie: Le quai
+partie_en: The dock
+consigne: Le gardien a laissé une note dans un fichier nommé -note. Essaie de l'afficher : la commande croit que tu lui donnes une option.
+consigne: Trouve comment lui parler d'un fichier, pas d'une option.
+consigne_en: The keeper left a note in a file named -note. Try to display it: the command thinks you are giving it an option.
+consigne_en: Find a way to talk about a file, not an option.
+indice: Le chemin complet d'un fichier ne commence jamais par un tiret.
+indice: Ici se dit aussi « . » : essaie avec ./ devant le nom.
+indice_en: The full path of a file never starts with a dash.
+indice_en: « Here » is also written « . »: try with ./ before the name.
+notion: shell/lire-un-fichier
+notion: shell/commande-et-options
+empreinte: cdabc843edbb46d869af9e9326e50036404b05509e94afb764898bcec67010b4

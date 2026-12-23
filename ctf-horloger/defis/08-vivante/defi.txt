@@ -1,0 +1,15 @@
+titre: La montre qui se réécrit
+titre_en: The watch that rewrites itself
+niveau: 4
+partie: Le mécanisme
+partie_en: The mechanism
+consigne: Lis cette montre avec --lire : la moitié n'a aucun sens. C'est normal, elle se répare toute seule en démarrant, et c'est seulement là que la vérification apparaît.
+consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d'emploi de la machine est fourni.
+consigne_en: Read this watch with --lire: half of it makes no sense. That is normal, it repairs itself when it starts, and only then does the check appear.
+consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
+indice: Les premières instructions transforment une partie de la mémoire. Refais la même transformation sur le fichier.
+indice: Ou ajoute une ligne à machine.py pour enregistrer la mémoire une fois réparée.
+indice_en: The first instructions transform a part of the memory. Do the same transformation on the file.
+indice_en: Or add a line to machine.py that saves the memory once it is repaired.
+notion: c/adresse-variable
+empreinte: 89bcad1d7cf636253f61c619c21b3a69a665b61981a2254ad4013f1025951fa3

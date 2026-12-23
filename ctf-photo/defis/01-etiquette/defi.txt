@@ -1,0 +1,11 @@
+titre: L'étiquette au dos
+titre_en: The label on the back
+niveau: 1
+partie: Sur le comptoir
+partie_en: On the counter
+consigne: Une photo contient plus que des pixels : le nom de l'appareil, la date, parfois un commentaire. Celui du photographe est resté dans port.png.
+consigne_en: A photo holds more than pixels: the camera name, the date, sometimes a comment. The photographer's comment is still inside port.png.
+indice: strings affiche tous les morceaux de texte lisibles d'un fichier.
+indice_en: strings prints every readable piece of text in a file.
+notion: shell/tube
+empreinte: e7b8afc778c5bd47ef40856e1cab8b5717980d6d20f2e4686acc12324eb9f9ca

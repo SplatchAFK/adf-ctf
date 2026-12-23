@@ -1,0 +1,18 @@
+titre: Les battements
+titre_en: The heartbeat
+niveau: 2
+partie: L'écoute
+partie_en: Listening
+consigne: Le protocole ICMP sert à savoir si une machine répond : c'est ce qu'utilise ping. On peut y glisser quelques octets, que personne ne regarde jamais.
+consigne: Une machine de cette capture en profite.
+consigne: python3 paquets.py capture.pcap affiche la capture ligne par ligne. Wireshark et tcpdump savent aussi l'ouvrir.
+consigne_en: The ICMP protocol is used to know whether a machine answers: that is what ping uses. You can slip a few bytes in it that nobody ever looks at.
+consigne_en: One machine in this capture takes advantage of it.
+consigne_en: python3 paquets.py capture.pcap prints the capture line by line. Wireshark and tcpdump can open it too.
+indice: Ne garde que les lignes ICMP qui vont vers la même adresse.
+indice: Un seul signe change dans chaque paquet.
+indice_en: Keep only the ICMP lines going to the same address.
+indice_en: Only one sign changes in each packet.
+notion: reseau/diagnostiquer
+notion: reseau/couches
+empreinte: c297cde0135bc7874d5d719100ec0ae32098da5ac1fa71c1ed618d34c705dac7

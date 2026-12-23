@@ -1,0 +1,15 @@
+titre: Deux tables pour le prix d'une
+titre_en: Two tables for the price of one
+niveau: 4
+partie: La réserve
+partie_en: The back room
+consigne: Le catalogue se cherche avec /chercher?mot=lampe. La base contient une autre table, que la page ne montre jamais : elle s'appelle reserve, et tu ne connais pas ses colonnes.
+consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne_en: The catalogue is searched with /chercher?mot=lampe. The database holds another table that the page never shows: it is called reserve, and you do not know its columns.
+consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+indice: UNION SELECT ajoute les lignes d'une deuxième question à la première. Il faut le même nombre de colonnes.
+indice: La table sqlite_master contient, dans sa colonne sql, la description de toutes les tables.
+indice_en: UNION SELECT adds the rows of a second question to the first one. You need the same number of columns.
+indice_en: The table sqlite_master holds, in its sql column, the description of every table.
+notion: failles-web/injection-sql
+empreinte: 979681f48cd55af9d742ff8eedc31e698b86eeaad5e99b38d1929a102ea835b3

@@ -1,0 +1,17 @@
+titre: Le tiroir secret
+titre_en: The secret drawer
+niveau: 1
+partie: La mémoire
+partie_en: The memory
+consigne: Un drapeau est caché quelque part dans le dossier maison. La commande ls toute seule ne le montrera pas.
+consigne: Trouve-le et lis-le.
+consigne_en: A flag is hidden somewhere in the maison folder. The ls command alone will not show it.
+consigne_en: Find it and read it.
+indice: Un nom qui commence par un point est caché. ls -a le montre.
+indice: Un nom avec des espaces s'écrit entre guillemets.
+indice_en: A name that starts with a dot is hidden. ls -a shows it.
+indice_en: A name with spaces is written between quotes.
+lieu: outil
+notion: shell/trouver-un-fichier
+notion: shell/noms-avec-espaces
+empreinte: 350ef0f75317b7a938517cc01e684b9ef9243abd4bf694b0054dd5f2faa92365

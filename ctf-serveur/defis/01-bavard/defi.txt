@@ -1,0 +1,16 @@
+titre: Le visiteur bavard
+titre_en: The chatty visitor
+niveau: 1
+partie: L'alerte
+partie_en: The alert
+consigne: acces.log contient toutes les demandes reçues cette nuit. Une adresse en a envoyé bien plus que les autres. Laquelle ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: acces.log holds every request received that night. One address sent far more than the others. Which one?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: La première colonne est l'adresse du visiteur.
+indice: cut, sort, uniq -c, sort -n : quatre petites commandes à la suite.
+indice_en: The first column is the visitor's address.
+indice_en: cut, sort, uniq -c, sort -n: four small commands in a row.
+notion: shell/trier
+notion: shell/compter
+empreinte: bc3874f17e3e396d5c87c89dbba7eed4ced2b52510fbf53a0345f95a8658007b

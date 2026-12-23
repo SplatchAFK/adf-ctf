@@ -1,0 +1,18 @@
+titre: La route la moins chère
+titre_en: The cheapest road
+niveau: 3
+partie: Le centre
+partie_en: The centre
+consigne: routes.txt décrit 1200 chemins entre 300 salles : départ, arrivée, prix. Chaque chemin se prend dans les deux sens.
+consigne: Quel est le prix le plus bas pour aller de la salle 1 à la salle 300 ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: routes.txt describes 1200 paths between 300 rooms: start, end, price. Each path works in both directions.
+consigne_en: What is the lowest price to go from room 1 to room 300?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Le chemin avec le moins de salles n'est pas forcément le moins cher.
+indice: Cherche « algorithme de Dijkstra » : on visite toujours la salle la moins chère d'abord.
+indice_en: The path with the fewest rooms is not always the cheapest.
+indice_en: Look up « Dijkstra's algorithm »: always visit the cheapest room first.
+notion: algorithmes/graphes
+notion: algorithmes/plus-court-chemin
+empreinte: c87f99e686e4ae95a8bfe69a1a114c102448df3d024c6094767ef3c8609c11f4

@@ -1,0 +1,16 @@
+titre: Le guichet trop poli
+titre_en: The counter that is too polite
+niveau: 3
+partie: La serrure
+partie_en: The lock
+consigne: guichet.sh connaît le drapeau et répète ce que tu lui dis. Sans changer le programme, fais-lui dire son secret. Lis-le bien : une commande y est dangereuse.
+consigne: Ici tout est à toi : c'est l'endroit pour s'exercer.
+consigne_en: guichet.sh knows the flag and repeats what you tell it. Without changing the program, make it say its secret. Read it carefully: one command in it is dangerous.
+consigne_en: Everything here is yours: this is the place to practise.
+indice: eval relit son texte comme une commande, variables comprises.
+indice: Le secret est dans une variable. Que se passe-t-il si ton nom est celui de la variable, avec un dollar devant ? Protège-le avec des apostrophes.
+indice_en: eval reads its text again as a command, variables included.
+indice_en: The secret is in a variable. What if your name is the name of that variable, with a dollar in front? Protect it with single quotes.
+notion: shell/variables
+notion: shell/resultat-d-une-commande
+empreinte: 126f7934eed571b8a3e5da998408d324ff865f6b25b33666fa7723e745d099ef

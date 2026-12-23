@@ -1,0 +1,13 @@
+titre: La note effacée
+titre_en: The erased note
+niveau: 1
+partie: La mémoire
+partie_en: The memory
+consigne: Nour a écrit un secret dans son dépôt, puis l'a effacé. Mais Git n'oublie rien.
+consigne: Ouvre le dépôt et retrouve la note.
+consigne_en: Nour wrote a secret in their repository, then erased it. But Git forgets nothing.
+consigne_en: Open the repository and find the note.
+indice: git log montre tous les commits, git log -p montre aussi ce qu'ils ont changé.
+indice_en: git log shows all the commits, git log -p also shows what they changed.
+notion: git/lire-historique
+empreinte: 84c0d4cb6f016130811369c4b049a1956cda360448e070579fb4cbdcaf6c66b8

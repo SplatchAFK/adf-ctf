@@ -1,0 +1,15 @@
+titre: Le bagage en trop
+titre_en: The extra luggage
+niveau: 2
+partie: Dans le tiroir
+partie_en: In the drawer
+consigne: bateau.png s'ouvre très bien. Pourtant le fichier est plus long que l'image : quelqu'un a collé autre chose derrière.
+consigne: Trouve où l'image se termine, sors ce qui suit, et ouvre-le.
+consigne_en: bateau.png opens just fine. Yet the file is longer than the picture: someone glued something else behind it.
+consigne_en: Find where the picture ends, take out what follows, and open it.
+indice: Une image PNG se termine toujours par les lettres IEND, puis quatre octets.
+indice: Ce qui suit commence par 1f 8b : c'est la signature de gzip.
+indice_en: A PNG picture always ends with the letters IEND, then four bytes.
+indice_en: What follows starts with 1f 8b: that is the signature of gzip.
+notion: shell/archives
+empreinte: 571f84eb151aa0355d69cec1d58da85f35038224f913dc2c152266db5cf33a69

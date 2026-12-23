@@ -1,0 +1,14 @@
+titre: La clé utilisée deux fois
+titre_en: The key used twice
+niveau: 3
+partie: L'encre invisible
+partie_en: The invisible ink
+consigne: Un masque aussi long que le message, tiré au hasard, utilisé une seule fois : personne ne peut le casser. Mais ici le même masque a servi deux fois, avec un OU exclusif (XOR).
+consigne: un.hex et deux.hex sont les messages masqués. Tu as aussi le premier message en clair, dans un.txt.
+consigne_en: A mask as long as the message, random, used only once: nobody can break it. But here the same mask was used twice, with an exclusive or (XOR).
+consigne_en: un.hex and deux.hex are the masked messages. You also have the first message in clear, in un.txt.
+indice: Masqué = clair XOR masque. Donc masque = clair XOR masqué.
+indice_en: Masked = clear XOR mask. So mask = clear XOR masked.
+notion: c/hexadecimal-binaire
+notion: cyber/chiffrement
+empreinte: 989c470702b218b89a4bf3b43fc89e9976923af62c8d0c8d56adbd6f3e6e2207

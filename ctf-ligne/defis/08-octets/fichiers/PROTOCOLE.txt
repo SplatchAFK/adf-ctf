@@ -1,0 +1,7 @@
+Un message = taille (2 octets, le plus fort en premier), corps, contrôle (1 octet).
+La taille est celle du corps seulement.
+Le contrôle est la somme des octets du corps, modulo 256.
+Le premier octet du corps est le genre :
+  1 : le serveur renvoie un message de genre 1 avec le texte « ici ».
+  2 : suivi d'un octet, le numéro du morceau, de 1 à 5. Le serveur répond avec un message de genre 2 et le morceau.
+  9 : erreur, avec une explication.

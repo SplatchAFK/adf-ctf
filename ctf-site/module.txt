@@ -1,0 +1,6 @@
+id: ctf-site
+genre: ctf
+nom: Le site abandonné
+description: Neuf petits sites qui tournent seulement sur ton ordinateur, et une faille dans chacun. Ouvre-les dans ton navigateur et cherche ce que leur auteur a oublié.
+version: 0.1.0
+base: 0.1.0

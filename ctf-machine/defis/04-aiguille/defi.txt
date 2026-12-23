@@ -1,0 +1,14 @@
+titre: Trois mille lignes
+titre_en: Three thousand lines
+niveau: 1
+partie: Le clavier
+partie_en: The keyboard
+consigne: carnet.txt est bien trop long à lire. Retrouve la seule ligne qui parle du phare, puis traduis le code qui la termine.
+consigne_en: carnet.txt is far too long to read. Find the only line that talks about the lighthouse, then translate the code at the end of it.
+indice: grep n'affiche que les lignes qui contiennent un mot.
+indice: La fin de la ligne est en base64 : base64 -d la traduit.
+indice_en: grep only shows the lines that contain a word.
+indice_en: The end of the line is base64: base64 -d translates it.
+notion: shell/chercher-un-mot
+notion: shell/tube
+empreinte: fa8e7b584ffbf6b48a01912e6202be7192acbbdfd634487fa42952ae52c1831e

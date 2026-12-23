@@ -1,0 +1,18 @@
+titre: Le compteur qui fait le tour
+titre_en: The counter that wraps around
+niveau: 2
+partie: Les bras
+partie_en: The arms
+consigne: Une pièce de rechange coûte 700 jetons et tu en as 100. Le robot calcule le prix total dans un nombre de 16 bits, qui ne peut pas dépasser 65535.
+consigne: Achète au moins une pièce.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: A spare part costs 700 tokens and you have 100. The robot computes the total price in a 16-bit number, which cannot go above 65535.
+consigne_en: Buy at least one part.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Après 65535, le compteur repart à 0.
+indice: Cherche une quantité dont le prix dépasse juste un multiple de 65536.
+indice_en: After 65535, the counter starts again at 0.
+indice_en: Look for a quantity whose price is just above a multiple of 65536.
+notion: c/debordement
+notion: c/signe-non-signe
+empreinte: fb96a97dd4c69a5c14b58627a220082ab5bdf70e5646991d9d4f26e42b4c0675

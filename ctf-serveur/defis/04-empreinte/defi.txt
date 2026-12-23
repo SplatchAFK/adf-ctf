@@ -1,0 +1,18 @@
+titre: Le fichier remplacé
+titre_en: The replaced file
+niveau: 2
+partie: L'enquête
+partie_en: The investigation
+consigne: Chaque soir, le serveur note l'empreinte de tous ses programmes. Voici les listes d'hier et d'aujourd'hui, rangées dans un ordre différent. Quel programme a changé ?
+consigne: Écris son chemin complet.
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: Every evening the server writes down the fingerprint of all its programs. Here are the lists of yesterday and today, in a different order. Which program changed?
+consigne_en: Write its full path.
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Trie les deux listes, puis compare-les.
+indice: comm ou diff ne marchent bien que sur des listes triées.
+indice_en: Sort both lists, then compare them.
+indice_en: comm and diff only work well on sorted lists.
+notion: shell/trier
+notion: mots-de-passe/hachage
+empreinte: 531aaaf371b1977b81a112d879400732f6e57c68ff6cc1548fe0cd30e92a1410

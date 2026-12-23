@@ -1,0 +1,18 @@
+titre: La fiche fantôme
+titre_en: The ghost card
+niveau: 4
+partie: Le cœur
+partie_en: The heart
+consigne: Le robot gère lui-même ses fiches. Tu peux en créer une pour un visiteur, la jeter, écrire une note, puis montrer la fiche du visiteur. Une fiche jetée est réutilisée pour la suivante, quelle qu'elle soit.
+consigne: Mais le robot n'oublie pas où était la première.
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: The robot manages its own cards. You can create one for a visitor, throw it away, write a note, then show the visitor's card. A card that was thrown away is reused for the next one, whatever it is.
+consigne_en: But the robot does not forget where the first one was.
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Après « jeter », le visiteur pointe toujours vers la même fiche.
+indice: Écris une note dans la fiche libérée : sa première lettre devient le rang du visiteur. Il faut un G.
+indice_en: After « jeter », the visitor still points to the same card.
+indice_en: Write a note in the freed card: its first letter becomes the visitor's rank. It must be a G.
+notion: c/liberer
+notion: c/apres-liberation
+empreinte: 5682a27fc68a7b8f91517456279cf3faebb4c8cf9b8887ea825f0ef091f6033f

@@ -1,0 +1,13 @@
+titre: Une pincée de sel
+titre_en: A pinch of salt
+niveau: 3
+partie: Le couloir des coffres
+partie_en: The vault corridor
+consigne: Cette fois, chaque compte a son propre sel, écrit à côté. L'empreinte est celle de sel + mot de passe. Impossible de tout casser d'un coup, il faut recommencer pour chacun.
+consigne: Une seule des 60 personnes a pris un mot de passe de la liste courants.txt. Donne-le à ouvrir.py.
+consigne_en: This time each account has its own salt, written next to it. The fingerprint is the one of salt + password. You cannot break everything at once, you must start again for each.
+consigne_en: Only one of the 60 people used a password from the list courants.txt. Give it to ouvrir.py.
+indice: Pour chaque compte, pour chaque mot : sha256(sel + mot).
+indice_en: For each account, for each word: sha256(salt + word).
+notion: mots-de-passe/hachage
+empreinte: c7bf4c79b9c1a78afddc6c15d142f5f2b93a910a04d031e8ca4060e49ef896a0

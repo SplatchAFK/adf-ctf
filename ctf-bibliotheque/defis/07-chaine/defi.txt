@@ -1,0 +1,14 @@
+titre: De livre en livre
+titre_en: From book to book
+niveau: 4
+partie: La réserve
+partie_en: The archive
+consigne: Chaque livre contient un signe et le numéro du livre à lire ensuite. Commence par le livre 1 et suis la chaîne jusqu'à un livre sans suite. Les signes, dans l'ordre, écrivent le drapeau.
+consigne: Tu peux le faire à la main, ou en une seule question.
+consigne: python3 demander.py "SELECT ..." pose ta question à bibliotheque.db.
+consigne_en: Each book holds a sign and the number of the book to read next. Start with book 1 and follow the chain until a book has no next one. The signs, in order, spell the flag.
+consigne_en: You can do it by hand, or with a single question.
+consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
+indice: WITH RECURSIVE permet à une question de se servir de son propre résultat.
+indice_en: WITH RECURSIVE lets a question use its own result.
+empreinte: 9193853c1327b42f5232e9e1e5b81a374a472503ade54d7a1be52360737a08c6

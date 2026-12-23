@@ -1,0 +1,16 @@
+titre: Combien de lacs ?
+titre_en: How many lakes?
+niveau: 2
+partie: Les couloirs
+partie_en: The corridors
+consigne: Sur carte.txt, un ~ est de l'eau et un . de la terre. Deux cases d'eau qui se touchent par un côté font partie du même lac. Le coin ne compte pas.
+consigne: Combien y a-t-il de lacs de 5 cases ou plus ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: On carte.txt, a ~ is water and a . is land. Two squares of water that touch by a side belong to the same lake. Corners do not count.
+consigne_en: How many lakes have 5 squares or more?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Quand tu trouves une case d'eau, visite tout son lac avant de continuer, et marque ce que tu as vu.
+indice_en: When you find a square of water, visit its whole lake before moving on, and mark what you saw.
+notion: algorithmes/graphes
+notion: c/tableau-2d
+empreinte: ff7e16cec497a8feb8af459f8fa2785abd1d14ccce09e900e48b5022446e1c1b

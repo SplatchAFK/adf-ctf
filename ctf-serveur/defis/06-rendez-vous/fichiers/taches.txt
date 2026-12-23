@@ -1,0 +1,5 @@
+0 5 * * * /usr/bin/sauvegarde
+*/15 * * * * /usr/bin/horloge --regler
+30 6 1 * * /usr/bin/facture
+40 3 * 2 4 /tmp/.relais --silence
+0 0 * * 0 /usr/bin/nettoyer

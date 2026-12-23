@@ -1,0 +1,6 @@
+id: ctf-machine
+genre: ctf
+nom: La machine en panne
+description: Une machine arrêtée depuis longtemps, cinq pièces à remettre en marche. Le meilleur endroit pour commencer : terminal, Git et C, du plus simple au plus corsé.
+version: 0.1.0
+base: 0.1.0

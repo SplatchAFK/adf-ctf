@@ -1,0 +1,14 @@
+titre: Le numéro manquant
+titre_en: The missing number
+niveau: 1
+partie: Les premières salles
+partie_en: The first rooms
+consigne: nombres.txt contient les nombres de 1 à 10000, dans le désordre, un par ligne. Il en manque un seul. Lequel ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: nombres.txt holds the numbers from 1 to 10000, shuffled, one per line. Only one is missing. Which one?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Compare la somme que tu devrais avoir avec celle que tu as.
+indice_en: Compare the sum you should have with the one you have.
+notion: algorithmes/complexite
+notion: python/boucles
+empreinte: 504dd9f277c6505c367bfee7c1d779b7bb79de493b65943def3496add2f62a29

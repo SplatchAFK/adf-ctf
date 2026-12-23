@@ -1,0 +1,11 @@
+titre: La petite fabrique
+titre_en: The small workshop
+niveau: 1
+partie: Le clavier
+partie_en: The keyboard
+consigne: Crée un dossier nommé atelier, et dedans un fichier vide nommé plan.txt. Puis lance sh porte.sh : il vérifie ton travail et te donne le drapeau.
+consigne_en: Create a folder named atelier, and inside it an empty file named plan.txt. Then run sh porte.sh: it checks your work and gives you the flag.
+indice: mkdir crée un dossier, touch crée un fichier vide.
+indice_en: mkdir creates a folder, touch creates an empty file.
+notion: shell/creer
+empreinte: a3819e661cf17d6988c6c94a99526c79ccddaadfa8f688f2e09b147e3d1cbd92

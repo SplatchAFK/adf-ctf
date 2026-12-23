@@ -1,0 +1,13 @@
+titre: Le coffre à quatre chiffres
+titre_en: The four-digit safe
+niveau: 3
+partie: La serrure
+partie_en: The lock
+consigne: Le coffre s'ouvre avec un code de 0 à 9999, que personne n'a noté. Le programme est à toi : lis-le, change-le, ou fais-lui essayer tous les codes.
+consigne_en: The safe opens with a code from 0 to 9999 that nobody wrote down. The program is yours: read it, change it, or make it try all the codes.
+indice: Une boucle dans le terminal peut lancer le programme 10 000 fois.
+indice: Ou ajoute une boucle for dans le programme, autour de la vérification.
+indice_en: A loop in the terminal can run the program 10,000 times.
+indice_en: Or add a for loop in the program, around the check.
+notion: c/boucle-for
+empreinte: 3ea1647e9cd2ed9b3bb8af55d7db3976adf4e21ee2d239ba615088e3b6efd91c

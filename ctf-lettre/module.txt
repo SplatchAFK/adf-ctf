@@ -1,0 +1,6 @@
+id: ctf-lettre
+genre: ctf
+nom: La lettre scellée
+description: Une lettre cachée dans un mur, écrite par quelqu'un qui ne voulait pas être lu. Dix secrets, du plus vieux code du monde au générateur mal choisi.
+version: 0.1.0
+base: 0.1.0

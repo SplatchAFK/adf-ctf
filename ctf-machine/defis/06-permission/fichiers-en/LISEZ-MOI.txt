@@ -1,0 +1,1 @@
+This program only opens if you run it directly: ./porte.sh

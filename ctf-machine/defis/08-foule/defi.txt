@@ -1,0 +1,14 @@
+titre: Seul dans la foule
+titre_en: Alone in the crowd
+niveau: 2
+partie: La mémoire
+partie_en: The memory
+consigne: temoins.txt contient plus de mille lignes qui ressemblent toutes à un drapeau. Le vrai est la seule ligne écrite une seule fois.
+consigne_en: temoins.txt holds more than a thousand lines that all look like a flag. The real one is the only line written once.
+indice: uniq compare une ligne avec sa voisine : il faut donc trier avant.
+indice: uniq -u ne garde que les lignes uniques.
+indice_en: uniq compares a line with its neighbour: so you must sort first.
+indice_en: uniq -u keeps only the unique lines.
+notion: shell/trier
+notion: shell/tube
+empreinte: 4d3a23217e9c5448855975828298431edb8fa9de00082d90ae7f5068c3ac33d4

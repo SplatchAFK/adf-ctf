@@ -1,0 +1,13 @@
+titre: Porte fermée
+titre_en: Closed door
+niveau: 1
+partie: Le moteur
+partie_en: The engine
+consigne: porte.sh donne le drapeau si tu le lances avec ./porte.sh, mais le système refuse. Donne-lui le droit de s'exécuter.
+consigne_en: porte.sh gives the flag if you run it with ./porte.sh, but the system refuses. Give it the right to run.
+indice: ls -l montre les droits, chmod les change.
+indice: Le droit d'exécuter se note x.
+indice_en: ls -l shows the permissions, chmod changes them.
+indice_en: The right to run is written x.
+notion: shell/droits
+empreinte: 6d0c7d6a7e3bbf4dd9180825226d465eaa5c97445d2f5d4d2326266d6eb3ad08

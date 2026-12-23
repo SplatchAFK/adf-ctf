@@ -1,0 +1,16 @@
+titre: La photo abîmée
+titre_en: The damaged photo
+niveau: 3
+partie: Dans le tiroir
+partie_en: In the drawer
+consigne: negatif.png ne s'ouvre plus : ses huit premiers octets ont été effacés. Tous les fichiers PNG du monde commencent par les mêmes huit octets.
+consigne: Remets-les, puis regarde l'image.
+consigne_en: negatif.png no longer opens: its first eight bytes were wiped. Every PNG file in the world starts with the same eight bytes.
+consigne_en: Put them back, then look at the picture.
+indice: Compare avec une image qui marche : xxd autre.png | head -1. Le défi en fournit une.
+indice: Sous Windows avec WSL, « explorer.exe image.png » ouvre l'image. Sur Mac, « open image.png ». Ailleurs, « xdg-open image.png ».
+indice_en: Compare with a picture that works: xxd autre.png | head -1. The challenge gives you one.
+indice_en: On Windows with WSL, « explorer.exe image.png » opens the picture. On a Mac, « open image.png ». Elsewhere, « xdg-open image.png ».
+notion: c/fichier-binaire
+notion: c/hexadecimal-binaire
+empreinte: 4cba57d24ebabce79d29c844829889b5acf97347fa8a9ea88e808e1efad94bc8

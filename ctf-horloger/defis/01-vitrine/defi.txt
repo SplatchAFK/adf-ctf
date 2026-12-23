@@ -1,0 +1,13 @@
+titre: La montre en verre
+titre_en: The glass watch
+niveau: 1
+partie: La vitrine
+partie_en: The window
+consigne: La première montre compare ton mot avec un mot écrit tel quel dans sa mémoire. Pas besoin de tout comprendre pour le voir.
+consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d'emploi de la machine est fourni.
+consigne_en: The first watch compares your word with a word written as is in its memory. No need to understand everything to see it.
+consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
+indice: strings montre.bin, ou l'option --lire de la machine.
+indice_en: strings montre.bin, or the --lire option of the machine.
+notion: c/zero-final
+empreinte: 3a5df5df388cdd31c87fe7ae9e913745e68e8f03a5ab6a752833d795dce2fd57

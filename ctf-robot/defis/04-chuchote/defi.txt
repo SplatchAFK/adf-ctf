@@ -1,0 +1,16 @@
+titre: Il en dit trop
+titre_en: It says too much
+niveau: 2
+partie: La tête
+partie_en: The head
+consigne: Le robot recopie ton message dans une zone de 16 places, puis le relit à voix haute. Le mot de passe du gardien est rangé juste après.
+consigne: En C, un texte s'arrête au premier zéro. Et s'il n'y en a pas ?
+consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne_en: The robot copies your message into an area of 16 places, then reads it out loud. The keeper's password is stored right after it.
+consigne_en: In C, a text stops at the first zero. What if there is none?
+consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+indice: Un message plus court est suivi d'un zéro. Un message de 16 signes, non.
+indice_en: A shorter message is followed by a zero. A message of 16 signs is not.
+notion: c/zero-final
+notion: c/sortir-limites
+empreinte: b44ed8d75ced32226b4abcc4a7fa9f24263784d05cfb0e608c748eb6a34a70d4

@@ -1,0 +1,16 @@
+titre: La station du cap
+titre_en: The cape station
+niveau: 3
+partie: La lanterne
+partie_en: The lantern
+consigne: meteo.json contient les relevés de 60 stations. Cherche la station qui a connu la pression la plus basse alors que son vent dépassait 90 au même moment.
+consigne: Le drapeau est flag_des_fous{code de cette station}.
+consigne_en: meteo.json holds the readings of 60 stations. Find the station that had the lowest pressure while its wind was above 90 at the same moment.
+consigne_en: The flag is flag_des_fous{code of that station}.
+indice: python3 lit un fichier JSON avec json.load, et tu te retrouves avec des listes et des dictionnaires.
+indice: Garde d'abord les relevés dont le vent dépasse 90, puis cherche le minimum.
+indice_en: python3 reads a JSON file with json.load, and you end up with lists and dictionaries.
+indice_en: First keep the readings with wind above 90, then look for the minimum.
+notion: python/dictionnaires
+notion: python/boucles
+empreinte: 23dd930b7d7e4e69a66396502da7fd46cdc9fe3b83d505661ca36f2a78a779aa

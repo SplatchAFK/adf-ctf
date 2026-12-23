@@ -1,0 +1,20 @@
+La machine a 256 octets de mémoire et des registres, r0, r1, r2... qui contiennent un nombre de 0 à 255.
+Le programme et ses données sont dans la même mémoire.
+
+fin                 arrête la machine
+mettre r, n         r reçoit le nombre n
+copier r, s         r reçoit la valeur de s
+ajouter r, s        r reçoit r + s, modulo 256
+retirer r, s        r reçoit r - s, modulo 256
+ou-seul r, s        r reçoit r XOR s
+lire r              r reçoit le signe suivant du mot donné, ou 0 à la fin
+ecrire r            affiche le signe contenu dans r
+comparer r, s       retient si r et s sont égaux
+sauter n            continue à l'octet n
+si-egal n           continue à l'octet n si la dernière comparaison était égale
+si-different n      continue à l'octet n si elle ne l'était pas
+charger r, s        r reçoit l'octet de mémoire numéro s
+ranger r, s         l'octet de mémoire numéro s reçoit r
+
+python3 machine.py montre.bin MOT        fait tourner la montre
+python3 machine.py --lire montre.bin     montre ses instructions
