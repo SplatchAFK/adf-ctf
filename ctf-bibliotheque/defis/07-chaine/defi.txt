@@ -11,4 +11,6 @@ consigne_en: You can do it by hand, or with a single question.
 consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
 indice: WITH RECURSIVE permet à une question de se servir de son propre résultat.
 indice_en: WITH RECURSIVE lets a question use its own result.
+notion: sql/programme
+notion: sql/sous-requetes
 empreinte: 9193853c1327b42f5232e9e1e5b81a374a472503ade54d7a1be52360737a08c6

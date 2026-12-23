@@ -2,5 +2,5 @@ id: ctf-coffre
 genre: ctf
 nom: Le coffre de la banque
 description: Une banque abandonnée, neuf portes, et des mots de passe choisis par des gens pressés. Apprends pourquoi ils tombent, pour que les tiens tiennent.
-version: 0.1.0
+version: 0.1.1
 base: 0.1.0

@@ -11,4 +11,6 @@ consigne_en: The flag is flag_des_fous{card of that person}.
 consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
 indice: JOIN relie deux tables : emprunts JOIN lecteurs ON emprunts.lecteur = lecteurs.id
 indice_en: JOIN links two tables: emprunts JOIN lecteurs ON emprunts.lecteur = lecteurs.id
+notion: sql/relier
+notion: bases-donnees/cles
 empreinte: 6a65f721629cce08560aac0d8599e488c2a24d25d2ad55c38ebed9e9deb797bc

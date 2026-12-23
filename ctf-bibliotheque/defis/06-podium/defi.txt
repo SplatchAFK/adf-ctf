@@ -11,4 +11,7 @@ indice: MAX(pages) avec GROUP BY rayon donne le nombre de pages. Il faut ensuite
 indice: ROW_NUMBER() OVER (PARTITION BY rayon ORDER BY pages DESC) numérote les livres dans chaque rayon.
 indice_en: MAX(pages) with GROUP BY rayon gives the number of pages. Then you need to find the book.
 indice_en: ROW_NUMBER() OVER (PARTITION BY rayon ORDER BY pages DESC) numbers the books inside each shelf.
+notion: sql/compter
+notion: sql/sous-requetes
+notion: sql/trier
 empreinte: 625755acba4912b7b2999f8901f591d309f0b9f16b4dc43af259e9aeac9febe9

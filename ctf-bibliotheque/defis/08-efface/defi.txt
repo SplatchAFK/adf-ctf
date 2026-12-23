@@ -13,4 +13,6 @@ indice: Une base SQLite est un simple fichier. strings en montre tous les textes
 indice: Le texte est retourné, comme lu dans un miroir. La commande rev retourne une ligne.
 indice_en: A SQLite database is a simple file. strings shows all its texts.
 indice_en: The text is reversed, as if read in a mirror. The rev command reverses a line.
+notion: analyse-forensique/effaces
+notion: sql/ecrire
 empreinte: fb3027faa46e41ffc8c7cdf2764489cee5f9eb2e42a8d80676fe1282b89858fd

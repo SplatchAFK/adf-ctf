@@ -11,4 +11,5 @@ indice: GROUP BY salle fait un paquet par salle, COUNT(*) compte chaque paquet.
 indice: Une condition sur un paquet s'écrit avec HAVING, pas avec WHERE.
 indice_en: GROUP BY salle makes one group per room, COUNT(*) counts each group.
 indice_en: A condition on a group is written with HAVING, not WHERE.
+notion: sql/compter
 empreinte: d2b505095d8fb6d8c2b1f96eee1179a1755cb0d3e329059b6a848cbaaef4bc0f

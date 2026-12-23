@@ -11,4 +11,6 @@ indice: SELECT * FROM livres LIMIT 5 montre à quoi ressemblent les colonnes.
 indice: WHERE ... AND ... AND ... réunit plusieurs conditions.
 indice_en: SELECT * FROM livres LIMIT 5 shows what the columns look like.
 indice_en: WHERE ... AND ... AND ... combines several conditions.
+notion: sql/filtrer
+notion: sql/choisir
 empreinte: 17ff201b58bd6be265e2ee0d9cea7fadf06d471456f868a13dcd9567106e5e11

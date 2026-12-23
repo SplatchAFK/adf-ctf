@@ -13,4 +13,6 @@ indice: Rien n'est égal à NULL, pas même NULL. retour = NULL ne trouve jamais
 indice: Écris retour IS NULL.
 indice_en: Nothing is equal to NULL, not even NULL. retour = NULL never finds anything.
 indice_en: Write retour IS NULL.
+notion: sql/vide
+notion: sql/filtrer
 empreinte: 269bd1bc2b445d2f5be3a8ba6208291e46e801322970849f298fb026003eede8
