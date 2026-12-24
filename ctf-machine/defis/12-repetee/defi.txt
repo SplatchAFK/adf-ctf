@@ -6,9 +6,7 @@ partie_en: The radio
 consigne: capte.txt est un message chiffré : chaque nombre est un signe combiné par ^ avec une clé de cinq nombres, qui recommence sans arrêt. Retrouve la clé grâce à ce que tu sais déjà du message.
 consigne_en: capte.txt is an encrypted message: each number is a sign combined by ^ with a key of five numbers, which starts over endlessly. Recover the key thanks to what you already know about the message.
 indice: Si a ^ cle donne b, alors a ^ b donne cle.
-indice: Le message commence par « flag_ » : cinq signes connus, cinq nombres de la clé.
 indice_en: If a ^ key gives b, then a ^ b gives key.
-indice_en: The message starts with « flag_ »: five known signs, five numbers of the key.
 notion: c/boucle-for
 notion: c/tableau-parcourir
 empreinte: b71c1d3de980a71f76acbb9fc77901006b0a6804e95d8dfd1e38a4273b760221

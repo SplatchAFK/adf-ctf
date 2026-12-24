@@ -7,9 +7,7 @@ consigne: Le gardien a laissé une note dans un fichier nommé -note. Essaie de 
 consigne: Trouve comment lui parler d'un fichier, pas d'une option.
 consigne_en: The keeper left a note in a file named -note. Try to display it: the command thinks you are giving it an option.
 consigne_en: Find a way to talk about a file, not an option.
-indice: Le chemin complet d'un fichier ne commence jamais par un tiret.
 indice: Ici se dit aussi « . » : essaie avec ./ devant le nom.
-indice_en: The full path of a file never starts with a dash.
 indice_en: « Here » is also written « . »: try with ./ before the name.
 notion: shell/lire-un-fichier
 notion: shell/commande-et-options

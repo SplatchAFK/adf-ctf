@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: collier.txt holds 5000 beads with their value. Some are worth less than nothing. You can cut a single piece of the necklace, as long as you like, without skipping a bead.
 consigne_en: What is the highest possible value of this piece?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Une seule lecture du début à la fin suffit.
 indice: Si ton total devient négatif, il vaut mieux repartir de zéro.
-indice_en: A single pass from start to end is enough.
 indice_en: If your total becomes negative, it is better to start again from zero.
 notion: algorithmes/complexite
 empreinte: 2e69c81af259ea75e34c862e16d224e8c2fa50a642c1c160f6e819f95b74f3ec

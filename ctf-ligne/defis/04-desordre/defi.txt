@@ -9,9 +9,7 @@ consigne: python3 paquets.py capture.pcap affiche la capture ligne par ligne. Wi
 consigne_en: A file crossed the cable over TCP, to port 9000. The pieces arrived out of order, and some of them twice. The seq number tells at which byte each piece starts.
 consigne_en: Rebuild the file and open it.
 consigne_en: python3 paquets.py capture.pcap prints the capture line by line. Wireshark and tcpdump can open it too.
-indice: Range les morceaux par seq, et garde chaque seq une seule fois.
 indice: from paquets import lire te donne les octets exacts, dans la clé donnees. Le fichier est compressé avec gzip.
-indice_en: Sort the pieces by seq, and keep each seq only once.
 indice_en: from paquets import lire gives you the exact bytes, under the donnees key. The file is compressed with gzip.
 notion: reseau/couches
 notion: python/dictionnaires

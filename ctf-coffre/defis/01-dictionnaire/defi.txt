@@ -7,9 +7,7 @@ consigne: La porte du hall s'ouvre avec un mot tout simple, choisi dans mots.txt
 consigne: Personne n'a envie de les taper un par un : écris une boucle.
 consigne_en: The door of the hall opens with a very simple word, taken from mots.txt. There are 1500 of them.
 consigne_en: Nobody wants to type them one by one: write a loop.
-indice: Dans le terminal, « while read mot; do … ; done < fichier » lit un fichier ligne par ligne. À toi d'écrire ce qu'il y a au milieu.
 indice: Plus rapide : dans un programme Python, « from ouvrir import essayer » te donne la fonction.
-indice_en: In the terminal, « while read word; do … ; done < file » reads a file line by line. Writing the middle part is up to you.
 indice_en: Faster: in a Python program, « from ouvrir import essayer » gives you the function.
 notion: shell/boucles
 notion: mots-de-passe/attaques

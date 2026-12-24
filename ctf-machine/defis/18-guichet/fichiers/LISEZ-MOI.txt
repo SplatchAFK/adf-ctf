@@ -1,1 +1,4 @@
-Le guichet connaît le drapeau, mais ne le dit à personne. Il répète pourtant tout ce qu'on lui donne.
+Ce guichet est une copie : son secret ne vaut rien, mais il a le même défaut que le vrai.
+Le vrai guichet est tenu par le gardien, avec le vrai drapeau.
+Essaie ici : sh guichet.sh Nour
+Recommence devant le gardien : adf gardien Nour

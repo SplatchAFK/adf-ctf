@@ -6,9 +6,7 @@ partie_en: The dock
 consigne: marees.csv contient dix ans de marées : date, heure, hauteur en centimètres, code du port. Le drapeau est flag_des_fous{code}, avec le code de la ligne où la mer est montée le plus haut.
 consigne_en: marees.csv holds ten years of tides: date, time, height in centimetres, harbour code. The flag is flag_des_fous{code}, with the code of the line where the sea rose the highest.
 indice: sort sait trier sur une colonne précise : regarde -t et -k dans son manuel.
-indice: Un nombre se trie avec -n. Sinon, 99 passe après 1200.
 indice_en: sort can sort on one column: look at -t and -k in its manual.
-indice_en: Numbers are sorted with -n. Otherwise 99 comes after 1200.
 notion: shell/trier
 notion: shell/tube
 empreinte: 63a53c0e2a35d128bc3cb9840f97f538a767aecdcbadc153a9858cd828a5f9b2

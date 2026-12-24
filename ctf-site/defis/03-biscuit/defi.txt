@@ -4,12 +4,11 @@ niveau: 2
 partie: L'entrée
 partie_en: The entrance
 consigne: Le site te reconnaît comme simple visiteur. Mais comment le sait-il ? Il te l'a écrit dans un cookie, et ce cookie est chez toi.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: The site knows you are a simple visitor. But how does it know? It wrote it in a cookie, and that cookie is on your side.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
-indice: F12, onglet Stockage ou Application, montre les cookies et permet de les changer.
-indice: curl sait aussi en envoyer : curl -b 'nom=valeur' http://localhost:8042
-indice_en: F12, the Storage or Application tab, shows the cookies and lets you change them.
-indice_en: curl can send them too: curl -b 'name=value' http://localhost:8042
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
+indice: F12, onglet Stockage ou Application, montre les cookies et permet de les changer. curl sait aussi en envoyer, avec -b 'nom=valeur'.
+indice_en: F12, the Storage or Application tab, shows the cookies and lets you change them. curl can send them too, with -b 'name=value'.
 notion: failles-web/sessions
-empreinte: aa7b8c6ce7fd8eb2f725fbf64a7f224e69d32c61562cc20419387a634e83e45f
+gardien: python3
+empreinte: 946e70fa9604c8398dc877e0dbe753eccbbdd6e1e488d3552aecaf9d86cba4dc

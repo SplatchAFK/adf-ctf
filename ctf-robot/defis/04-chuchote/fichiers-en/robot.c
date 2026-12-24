@@ -2,13 +2,11 @@
 #include <stdlib.h>
 #include <string.h>
 
-static const unsigned char contenu[] = {59, 49, 60, 58, 2, 57, 56, 46, 2, 59, 50, 40, 46, 38, 15, 14, 31, 14, 25, 7, 14, 100, 110, 11, 28, 30, 13, 106, 32};
+static const char contenu[] = "the copy is open, go to adf gardien";
 
 static void ouvrir(void)
 {
-	for (size_t i = 0; i < sizeof contenu; i++)
-		putchar(contenu[i] ^ 93);
-	putchar('\n');
+	puts(contenu);
 }
 
 enum { MESSAGE = 16, MEMOIRE = 64 };
@@ -22,7 +20,7 @@ int main(int nombre, char **mots)
 		return 2;
 	}
 	for (size_t i = 0; i < sizeof contenu; i++)
-		memoire[MESSAGE + i] = (char)(contenu[i] ^ 93);
+		memoire[MESSAGE + i] = contenu[i];
 	for (size_t i = 0; mots[1][i] != '\0' && i < MESSAGE; i++)
 		memoire[i] = mots[1][i];
 	printf("You said: %s\n", memoire);

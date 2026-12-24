@@ -6,9 +6,7 @@ partie_en: The wax
 consigne: À côté de la lettre, il y avait un livre. Le message est une suite de couples : numéro de ligne, puis numéro du signe dans cette ligne, en comptant à partir de 1. Les espaces comptent.
 consigne_en: Next to the letter there was a book. The message is a list of pairs: line number, then number of the sign in that line, counting from 1. Spaces count.
 indice: En Python, le premier signe porte le numéro 0 : pense à enlever 1.
-indice: sed -n '12p' affiche la ligne 12, et cut -c5 son cinquième signe.
 indice_en: In Python the first sign has number 0: remember to subtract 1.
-indice_en: sed -n '12p' prints line 12, and cut -c5 its fifth sign.
 notion: shell/tube
 notion: python/fichiers
 empreinte: 2b9ce923bc7f5db9fcbb06beb266bdfbfb6bffa8bedf3fefb0b0d38b22ca316f

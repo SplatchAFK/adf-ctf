@@ -10,9 +10,7 @@ consigne_en: A boat sends its position all the time. The Espadon changed its num
 consigne_en: In positions.csv, find its number and the time of its last position before the signal stopped. Answer with both, like this: 299123456 23:15
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Trie par numéro, puis par heure, et regarde l'écart entre deux lignes qui se suivent.
-indice: Plusieurs bateaux ont des trous plus courts, parfois de plus de trois heures. Un seul dépasse quatre heures. Un bateau qui part et ne revient pas n'est pas un trou.
 indice_en: Sort by number, then by time, and look at the gap between two lines that follow each other.
-indice_en: Several boats have shorter gaps, sometimes over three hours. Only one goes over four hours. A boat that leaves and never returns is not a gap.
 notion: bateaux-avions/silence
 notion: bateaux-avions/ais
 notion: shell/trier

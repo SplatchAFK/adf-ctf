@@ -7,9 +7,7 @@ consigne: nombres.txt contient 20 000 nombres. Deux d'entre eux, et deux seuleme
 consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
 consigne_en: nombres.txt holds 20,000 numbers. Two of them, and only two, add up to 100000. Give their product.
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Essayer tous les couples fait 200 millions d'essais : ça marche, mais lentement.
 indice: Pour chaque nombre, tu sais déjà lequel il te faudrait. Un ensemble répond tout de suite s'il est là.
-indice_en: Trying all pairs means 200 million tries: it works, but slowly.
 indice_en: For each number, you already know which one you need. A set tells you at once whether it is there.
 notion: algorithmes/tables-hachage
 notion: algorithmes/complexite

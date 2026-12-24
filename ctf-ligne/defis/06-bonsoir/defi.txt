@@ -4,10 +4,11 @@ niveau: 2
 partie: Les profondeurs
 partie_en: The deep
 consigne: Ce serveur suit un petit protocole, comme tous les serveurs. Il te dit lui-même ce qu'il attend, une ligne après l'autre. nc te permet de lui parler à la main.
-consigne: Lance python3 serveur.py dans un terminal, et parle-lui depuis un autre, sur le port 9042. Règle : ne lis pas serveur.py.
+consigne: Lance adf gardien dans un terminal, et parle-lui depuis un autre, sur le port 9042. Son code n'est pas chez toi, comme celui d'un vrai serveur.
 consigne_en: This server follows a small protocol, like all servers. It tells you what it expects, one line after the other. nc lets you talk to it by hand.
-consigne_en: Run python3 serveur.py in one terminal, and talk to it from another one, on port 9042. Rule: do not read serveur.py.
+consigne_en: Run adf gardien in one terminal, and talk to it from another one, on port 9042. Its code is not on your side, as with a real server.
 indice: nc localhost 9042, puis écris et valide avec Entrée.
 indice_en: nc localhost 9042, then type and press Enter.
 notion: reseau/ports-tcp-udp
-empreinte: dd25b3846de7d1bbeeae8cfe6a9165ecc98237e2ca6f7795eccc110b53f2b340
+gardien: python3
+empreinte: 3123e3be6cb4c986e5972f7ea1966444e75b2d9fc46e94b1c1a30a25c3f75a05

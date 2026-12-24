@@ -2,13 +2,11 @@
 #include <stdlib.h>
 #include <string.h>
 
-static const unsigned char contenu[] = {59, 49, 60, 58, 2, 57, 56, 46, 2, 59, 50, 40, 46, 38, 106, 11, 101, 17, 31, 5, 21, 21, 11, 7, 15, 30, 111, 17, 32};
+static const char contenu[] = "Open! Do it again with the real robot: adf gardien";
 
 static void ouvrir(void)
 {
-	for (size_t i = 0; i < sizeof contenu; i++)
-		putchar(contenu[i] ^ 93);
-	putchar('\n');
+	puts(contenu);
 }
 
 enum { MODE = 4, TIROIRS = 5, MEMOIRE = 13 };

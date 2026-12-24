@@ -8,8 +8,6 @@ consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d
 consigne_en: This one adds something to each sign of your word before comparing it.
 consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
 indice: Lis la boucle avec --lire : quel registre change entre « lire » et « comparer » ?
-indice: Pour revenir en arrière, enlève ce que la montre ajoute.
 indice_en: Read the loop with --lire: which register changes between « lire » and « comparer »?
-indice_en: To go back, subtract what the watch adds.
 notion: c/caractere-nombre
 empreinte: ea020e4b14c45a41f813e0d126bf604dd9d6471e53966dc52ec5eeb2bc901cdf

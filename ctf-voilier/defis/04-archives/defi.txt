@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: The port has a website. Today, the sailboat is no longer in the list of boats. Someone removed it.
 consigne_en: The archives folder holds one copy of the page per day. On which date is the Espadon missing for the first time?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Les noms des fichiers sont des dates : dans l'ordre alphabétique, ils sont dans l'ordre du temps.
 indice: grep -L affiche les fichiers qui ne contiennent pas un mot. Vérifie que la page n'était pas simplement en panne ce jour-là.
-indice_en: The file names are dates: in alphabetical order, they are in time order.
 indice_en: grep -L lists the files that do not contain a word. Check that the page was not simply broken that day.
 notion: archives-web/remonter
 notion: archives-web/comparer

@@ -5,14 +5,13 @@ partie: La réserve
 partie_en: The back room
 consigne: Cette fois, le cookie est signé : si tu le changes, le site s'en rend compte. La signature est le SHA-256 de « secret + point + contenu ». Le secret est un mot très courant, présent dans mots.txt.
 consigne: Trouve-le, puis signe toi-même le contenu role:gardien.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: This time the cookie is signed: if you change it, the site notices. The signature is the SHA-256 of « secret + dot + content ». The secret is a very common word, found in mots.txt.
 consigne_en: Find it, then sign the content role:gardien yourself.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
-indice: Tu as un cookie valable : essaie chaque mot jusqu'à retrouver sa signature.
-indice: Le cookie a la forme jeton=contenu.signature
-indice_en: You have a valid cookie: try each word until you find its signature.
-indice_en: The cookie looks like jeton=content.signature
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
+indice: Tu as un cookie valable, de la forme jeton=contenu.signature : essaie chaque mot jusqu'à retrouver sa signature.
+indice_en: You have a valid cookie, written jeton=content.signature: try each word until you find its signature.
 notion: failles-web/sessions
 notion: mots-de-passe/hachage
-empreinte: 52e5703c4f2b67abba9d7eb9b7fdfd4c816c2ef5ed52fac6d8328e00e7071be9
+gardien: python3
+empreinte: ddc086250533c285ccde0320a08df9f6663654ed55c2049008a022d6816705ee

@@ -8,9 +8,7 @@ consigne: Tout est dans empreintes.txt.
 consigne_en: Eight signs, capital letters and digits: almost three thousand billion possibilities. But to save time, the old system cut the word into two halves of four signs and kept one fingerprint for each.
 consigne_en: Everything is in empreintes.txt.
 indice: Quatre signes parmi 36 : 1,7 million de possibilités seulement, et une seule passe suffit pour les deux moitiés.
-indice: itertools.product(signes, repeat=4) les parcourt toutes.
 indice_en: Four signs out of 36: only 1.7 million possibilities, and a single pass is enough for both halves.
-indice_en: itertools.product(signs, repeat=4) goes through them all.
 notion: mots-de-passe/hachage
 notion: algorithmes/complexite
 empreinte: bb48718ee93dfafe1d81d82e56d2c3ec9c8dbd8aced462f65edb609a573d5f4d

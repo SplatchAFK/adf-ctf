@@ -2,5 +2,5 @@ id: ctf-robot
 genre: ctf
 nom: Le robot oublié
 description: Un vieux robot, programmé en C par quelqu'un de pressé. Chaque programme a un seul défaut de mémoire. Trouve-le, sers-t'en, et tu ne l'écriras plus jamais.
-version: 0.1.0
+version: 0.2.0
 base: 0.1.0

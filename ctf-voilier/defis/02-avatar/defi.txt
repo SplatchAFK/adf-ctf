@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: brume_salee writes almost nothing under that name. But people often reuse the same profile picture.
 consigne_en: comptes.csv lists 4,000 public accounts, with the fingerprint of their picture. Which other username has the same one?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Trouve d'abord la ligne de brume_salee, et note la valeur de la colonne avatar.
 indice: Attention : beaucoup de comptes ont l'image par défaut de leur site. Ce n'est pas une preuve.
-indice_en: First find the line of brume_salee, and note the value of the avatar column.
 indice_en: Careful: many accounts use the default picture of their site. That proves nothing.
 notion: pseudos-comptes/avatar
 notion: pseudos-comptes/meme-personne

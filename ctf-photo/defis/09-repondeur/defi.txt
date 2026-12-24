@@ -8,8 +8,6 @@ consigne: Le message morse contient les 14 signes du drapeau, et rien d'autre.
 consigne_en: repondeur.wav contains beeps, short and long. You can listen and take notes, or write a program that measures the length of each sound.
 consigne_en: The Morse message holds the 14 signs of the flag, and nothing else.
 indice: Le module wave de Python lit le fichier : 8000 nombres par seconde, un octet chacun, et 128 veut dire silence.
-indice: Découpe en tranches d'un dixième de seconde : une tranche sonne, ou se tait.
 indice_en: Python's wave module reads the file: 8000 numbers per second, one byte each, and 128 means silence.
-indice_en: Cut it into slices of a tenth of a second: a slice either sounds or is silent.
 notion: python/dictionnaires
 empreinte: 8d2da091fc6a5c48764437caebc67578ce1a41ed53f69c1049050515aaa271f2

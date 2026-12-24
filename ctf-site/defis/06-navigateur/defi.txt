@@ -4,13 +4,12 @@ niveau: 2
 partie: Le comptoir
 partie_en: The counter
 consigne: Ce site n'accepte que le navigateur Phare/1.0, et seulement si tu arrives depuis la page http://phare.example/. Ton navigateur annonce tout ça lui-même, dans les en-têtes de sa demande.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: This site only accepts the browser Phare/1.0, and only if you come from the page http://phare.example/. Your browser announces all this itself, in the headers of its request.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
-indice: Les deux en-têtes s'appellent User-Agent et Referer.
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
 indice: curl -A change le premier, curl -e le second.
-indice_en: The two headers are called User-Agent and Referer.
 indice_en: curl -A changes the first one, curl -e the second.
 notion: reseau/http
 notion: failles-web/lire-requete
-empreinte: e756ee660b5bdd6cac837dcf2a3893b01991d127c6386d9c727d7ce380263500
+gardien: python3
+empreinte: 5d62a312ef69f7279a07316095c0719b9a0e87e45e10be0ca5ef94785fe69e75

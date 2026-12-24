@@ -7,9 +7,7 @@ consigne: horizon.png fait 400 pixels sur 120. C'est du moins ce que dit son en-
 consigne: Corrige la hauteur pour voir le reste.
 consigne_en: horizon.png is 400 pixels by 120. At least that is what its header says. But the image data goes on much further down.
 consigne_en: Fix the height to see the rest.
-indice: La hauteur est écrite sur quatre octets, à partir de l'octet 20 du fichier.
-indice: Certains programmes refusent l'image si le contrôle ne suit pas : c'est zlib.crc32 des octets 12 à 28, écrit aux octets 29 à 32.
-indice_en: The height is written on four bytes, starting at byte 20 of the file.
-indice_en: Some programs refuse the picture if the checksum does not follow: it is zlib.crc32 of bytes 12 to 28, written at bytes 29 to 32.
+indice: La hauteur est écrite sur quatre octets, à partir de l'octet 20 du fichier. Certains programmes refusent l'image si le contrôle ne suit pas : c'est zlib.crc32 des octets 12 à 28, écrit aux octets 29 à 32.
+indice_en: The height is written on four bytes, starting at byte 20 of the file. Some programs refuse the image if the checksum does not match: it is zlib.crc32 of bytes 12 to 28, written at bytes 29 to 32.
 notion: c/fichier-binaire
 empreinte: bc3adcb1de53ec5ff14c5077152a20c0b6e857c34e94c3043fec7a85ddccc545

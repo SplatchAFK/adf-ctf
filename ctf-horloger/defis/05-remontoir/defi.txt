@@ -8,8 +8,6 @@ consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d
 consigne_en: The key changes at each round, but never at random.
 consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
 indice: Deux registres avancent : l'un sert de clé, l'autre fait avancer la clé.
-indice: Refais la suite des clés sur le papier pour les trois premiers tours.
 indice_en: Two registers move: one is the key, the other moves the key.
-indice_en: Write the list of keys on paper for the first three rounds.
 notion: c/boucle-for
 empreinte: 4ac36ccfd9cc6689c9526b60b008fa5168d9cb3a118b6ab910816e9d9005d946

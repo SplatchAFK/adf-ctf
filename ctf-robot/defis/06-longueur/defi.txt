@@ -5,14 +5,13 @@ partie: La tête
 partie_en: The head
 consigne: Tu donnes une longueur, puis un message. Le robot refuse les longueurs de plus de 16. Mais il lit cette longueur comme un nombre avec signe, et s'en sert ensuite sans signe.
 consigne: Son mode est 24 cases plus loin que le début du message, et il doit valoir la lettre R.
-consigne: Pour construire : cc -std=c17 robot.c -o robot. La règle : lis le programme autant que tu veux, mais ne le change pas.
+consigne: Pour construire ta copie : cc -std=c17 robot.c -o robot. Quand tu sais l'ouvrir, donne les mêmes mots au vrai robot : adf gardien. C'est lui qui a le drapeau.
 consigne_en: You give a length, then a message. The robot refuses lengths above 16. But it reads this length as a signed number, then uses it without a sign.
 consigne_en: Its mode is 24 cells after the start of the message, and it must hold the letter R.
-consigne_en: To build it: cc -std=c17 robot.c -o robot. The rule: read the program as much as you like, but do not change it.
+consigne_en: To build your copy: cc -std=c17 robot.c -o robot. When you know how to open it, give the same words to the real robot: adf gardien. That one has the flag.
 indice: -1 est plus petit que 16. Une fois rangé dans un octet sans signe, il devient 255.
-indice: Le 25e signe du message tombe dans le mode.
 indice_en: -1 is smaller than 16. Once stored in an unsigned byte, it becomes 255.
-indice_en: The 25th sign of the message falls into the mode.
 notion: c/signe-non-signe
 notion: c/debordement
-empreinte: dffcc1e601ff961d924b47f2a121849aa56aa137a0082413261f9567a52225eb
+gardien: c
+empreinte: dbd508aa49f16b73f05af465578f7cdf651f6b0a826de1b9fbb5033e843dbcd4

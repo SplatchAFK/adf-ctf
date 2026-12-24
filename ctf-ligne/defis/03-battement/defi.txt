@@ -9,9 +9,7 @@ consigne: python3 paquets.py capture.pcap affiche la capture ligne par ligne. Wi
 consigne_en: The ICMP protocol is used to know whether a machine answers: that is what ping uses. You can slip a few bytes in it that nobody ever looks at.
 consigne_en: One machine in this capture takes advantage of it.
 consigne_en: python3 paquets.py capture.pcap prints the capture line by line. Wireshark and tcpdump can open it too.
-indice: Ne garde que les lignes ICMP qui vont vers la même adresse.
 indice: Un seul signe change dans chaque paquet.
-indice_en: Keep only the ICMP lines going to the same address.
 indice_en: Only one sign changes in each packet.
 notion: reseau/diagnostiquer
 notion: reseau/couches

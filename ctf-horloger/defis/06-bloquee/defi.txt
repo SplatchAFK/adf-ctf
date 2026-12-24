@@ -7,9 +7,7 @@ consigne: Cette montre connaît le drapeau et sait l'afficher, mais elle s'arrê
 consigne: Change le programme lui-même : un seul octet suffit.
 consigne_en: This watch knows the flag and can print it, but it always stops before. No word unlocks it.
 consigne_en: Change the program itself: a single byte is enough.
-indice: Deux instructions se suivent : une comparaison qui échoue toujours, puis un saut.
 indice: si-egal porte le numéro 10, si-different le numéro 11. Un éditeur hexadécimal ou trois lignes de Python changent un octet.
-indice_en: Two instructions follow each other: a comparison that always fails, then a jump.
 indice_en: si-egal has number 10, si-different number 11. A hex editor or three lines of Python change one byte.
 notion: c/si-sinon
-empreinte: b06cc9d3a26714ddca68e0192b93c9cb672973bf7aa4489a7fd3567a5548be04
+empreinte: 974fe3969bb56d28398761991cedbd0e201c1d58ed3eac159304d8689a3d948b

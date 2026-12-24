@@ -10,9 +10,7 @@ consigne_en: Nobody told you what this database contains. SQLite keeps the list 
 consigne_en: One of the tables should not be there.
 consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
 indice: SELECT name, sql FROM sqlite_master
-indice: Regarde ensuite tout le contenu de la table étrange.
 indice_en: SELECT name, sql FROM sqlite_master
-indice_en: Then look at the whole content of the strange table.
 notion: sql/idee
 notion: sql/creer
 empreinte: 57e5dc0e013ce368870f10b95951d5859494a04d413bb2ad8243a4bbfe74b243

@@ -8,9 +8,7 @@ consigne: Exemple : Lampe07!
 consigne_en: « It needs a digit and a sign? Easy. » The accountant took a word from mots.txt, put a capital at the start, then two digits and an exclamation mark at the end.
 consigne_en: Example: Lampe07!
 indice: 300 mots et 100 nombres : 30 000 essais. Deux boucles l'une dans l'autre suffisent.
-indice: Écris le nombre sur deux chiffres : f"{n:02}"
 indice_en: 300 words and 100 numbers: 30,000 tries. Two nested loops are enough.
-indice_en: Write the number with two digits: f"{n:02}"
 notion: mots-de-passe/attaques
 notion: c/boucles-imbriquees
 empreinte: 362c7577e6872463dc4565488f4c60a97e39a806868befa456698f6f28e8f869

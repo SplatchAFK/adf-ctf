@@ -8,9 +8,7 @@ consigne: Trouve-le et lis-le.
 consigne_en: A flag is hidden somewhere in the maison folder. The ls command alone will not show it.
 consigne_en: Find it and read it.
 indice: Un nom qui commence par un point est caché. ls -a le montre.
-indice: Un nom avec des espaces s'écrit entre guillemets.
 indice_en: A name that starts with a dot is hidden. ls -a shows it.
-indice_en: A name with spaces is written between quotes.
 lieu: outil
 notion: shell/trouver-un-fichier
 notion: shell/noms-avec-espaces

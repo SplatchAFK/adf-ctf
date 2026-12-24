@@ -1,3 +1,4 @@
 To build the lock: cc -std=c17 serrure.c -o serrure
 Then introduce yourself: ./serrure Nour
 The rule: do not change the program. Everything depends on what you write after its name.
+When your lock opens, do the same thing in front of the keeper, who has the real flag: adf gardien Nour

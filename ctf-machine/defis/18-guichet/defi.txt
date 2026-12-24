@@ -3,14 +3,13 @@ titre_en: The counter that is too polite
 niveau: 3
 partie: La serrure
 partie_en: The lock
-consigne: guichet.sh connaît le drapeau et répète ce que tu lui dis. Sans changer le programme, fais-lui dire son secret. Lis-le bien : une commande y est dangereuse.
-consigne: Ici tout est à toi : c'est l'endroit pour s'exercer.
-consigne_en: guichet.sh knows the flag and repeats what you tell it. Without changing the program, make it say its secret. Read it carefully: one command in it is dangerous.
-consigne_en: Everything here is yours: this is the place to practise.
-indice: eval relit son texte comme une commande, variables comprises.
-indice: Le secret est dans une variable. Que se passe-t-il si ton nom est celui de la variable, avec un dollar devant ? Protège-le avec des apostrophes.
-indice_en: eval reads its text again as a command, variables included.
-indice_en: The secret is in a variable. What if your name is the name of that variable, with a dollar in front? Protect it with single quotes.
+consigne: guichet.sh répète ce que tu lui dis, et garde un secret. Lis-le bien : une commande y est dangereuse. Fais-lui dire son secret sans changer le programme.
+consigne: Ce guichet est une copie. Quand tu as trouvé comment faire, refais-le devant le vrai, avec adf gardien : c'est lui qui a le drapeau.
+consigne_en: guichet.sh repeats what you tell it, and keeps a secret. Read it carefully: one command in it is dangerous. Make it say its secret without changing the program.
+consigne_en: This counter is a copy. Once you know how, do it again in front of the real one, with adf gardien: that one has the flag.
+indice: eval relit son texte comme une commande, variables comprises. Que se passe-t-il si ton nom est celui de la variable, avec un dollar devant ? Protège-le avec des apostrophes.
+indice_en: eval reads its text again as a command, variables included. What if your name is the name of the variable, with a dollar in front? Protect it with single quotes.
 notion: shell/variables
 notion: shell/resultat-d-une-commande
-empreinte: 126f7934eed571b8a3e5da998408d324ff865f6b25b33666fa7723e745d099ef
+gardien: sh
+empreinte: 5053618f4505237e4e635f6f0af90b1110ae01f3379059345425d066e9d0fd6f

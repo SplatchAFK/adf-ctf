@@ -8,9 +8,7 @@ consigne: L'auteur commence toutes ses lettres par « Cher gardien du mur ».
 consigne_en: Each letter was shifted according to a secret six-letter word, repeated from start to end. Only letters count: spaces and signs do not move the word forward.
 consigne_en: The author starts every letter with « Dear keeper of the wall ».
 indice: La lettre écrite moins la lettre voulue donne la lettre du mot secret.
-indice: Avec six lettres connues, tu as le mot entier. Refais ensuite le décalage à l'envers.
 indice_en: The written letter minus the wanted letter gives the letter of the secret word.
-indice_en: With six known letters you have the whole word. Then shift everything back.
 notion: c/parcourir-chaine
 notion: python/texte
 empreinte: 57a7b5a96c8f55528dd307702daec59f05c48741e1f755bfe463824ebd133c0e

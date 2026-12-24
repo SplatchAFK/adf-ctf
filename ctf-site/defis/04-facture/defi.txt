@@ -5,13 +5,12 @@ partie: Le comptoir
 partie_en: The counter
 consigne: Ta facture est à l'adresse /facture?numero=1042. Le serveur vérifie qu'elle existe, mais pas qu'elle est à toi.
 consigne: Le drapeau est dans la facture de quelqu'un d'autre, entre 1000 et 1100.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: Your bill is at /facture?numero=1042. The server checks that it exists, but not that it is yours.
 consigne_en: The flag is in somebody else's bill, between 1000 and 1100.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
-indice: Change le nombre dans l'adresse.
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
 indice: Une boucle avec curl visite les cent pages en un instant.
-indice_en: Change the number in the address.
 indice_en: A loop with curl visits the hundred pages in no time.
 notion: failles-web/controle-acces
-empreinte: b60fa9a77e976a2417f4070e5f170e9c6878482315038bfc92c0c539f27c8199
+gardien: python3
+empreinte: 8769367fe4337fa377b8f740bf47f224ed54506c280b98ea8a7569a7f4a08844

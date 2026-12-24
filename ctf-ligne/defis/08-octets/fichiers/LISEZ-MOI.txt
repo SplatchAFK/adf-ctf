@@ -1,0 +1,6 @@
+Ce dossier ne contient pas le serveur : c'est le gardien qui le fait tourner, sur ton ordinateur.
+
+  adf gardien          le serveur écoute sur le port 9042
+  adf gardien 9050     pareil, sur un autre port
+
+Laisse ce terminal ouvert et parle au serveur depuis un autre.

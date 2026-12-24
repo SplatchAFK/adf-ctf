@@ -6,8 +6,6 @@ partie_en: The engine
 consigne: phrase.c doit afficher le drapeau, mais il ne compile pas. Lis les messages du compilateur, du premier au dernier, et répare.
 consigne_en: phrase.c should print the flag, but it does not compile. Read the compiler messages, from first to last, and repair it.
 indice: Commence toujours par la première erreur : les suivantes en découlent souvent.
-indice: Il y a trois fautes : une ligne qui manque en haut, un point-virgule, et un nom mal écrit.
 indice_en: Always start with the first error: the next ones often come from it.
-indice_en: There are three mistakes: a missing line at the top, a semicolon, and a misspelled name.
 notion: c/premier-programme
 empreinte: 28e6be9e70e778f7ec9ef68e5e1b092204a0bcd7b918e8efc713e33988d92bcf

@@ -1,0 +1,6 @@
+This folder does not hold the website: the keeper runs it, on your computer.
+
+  adf gardien          opens the site on http://localhost:8042
+  adf gardien 8050     the same, on another number
+
+Leave this window open and work in another one, or in your browser.

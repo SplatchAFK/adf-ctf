@@ -8,4 +8,4 @@ consigne_en: Create a folder named atelier, and inside it an empty file named pl
 indice: mkdir crée un dossier, touch crée un fichier vide.
 indice_en: mkdir creates a folder, touch creates an empty file.
 notion: shell/creer
-empreinte: a3819e661cf17d6988c6c94a99526c79ccddaadfa8f688f2e09b147e3d1cbd92
+empreinte: b6277a77c80fbeb0ac5a45154d51dbafb66e7f6e2a0bceaf79931f88b0b3ca4d

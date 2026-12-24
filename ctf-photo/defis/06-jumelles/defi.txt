@@ -7,9 +7,7 @@ consigne: avant.png et apres.png ont été prises à une seconde d'intervalle. �
 consigne: Demande à un programme de ne garder que ce qui change.
 consigne_en: avant.png and apres.png were taken one second apart. To the eye they are identical.
 consigne_en: Ask a program to keep only what changes.
-indice: Dessine une nouvelle image : blanc si les deux pixels sont différents, noir sinon.
 indice: Avec Pillow : ImageChops.difference, puis pousse la luminosité.
-indice_en: Draw a new picture: white if the two pixels differ, black otherwise.
 indice_en: With Pillow: ImageChops.difference, then push the brightness.
 notion: python/boucles
 notion: c/tableau-2d

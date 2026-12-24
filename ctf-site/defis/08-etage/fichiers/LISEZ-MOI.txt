@@ -1,0 +1,6 @@
+Ce dossier ne contient pas le site : c'est le gardien qui le fait tourner, sur ton ordinateur.
+
+  adf gardien          ouvre le site sur http://localhost:8042
+  adf gardien 8050     pareil, sur un autre numéro
+
+Laisse cette fenêtre ouverte et travaille dans une autre, ou dans ton navigateur.

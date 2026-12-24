@@ -10,9 +10,7 @@ consigne_en: One last photo shows the Espadon, at anchor in a cove. Around it yo
 consigne_en: carte.csv holds every object of the coast. Which cove has all three within 800 metres, and no wind turbine within 3 kilometres?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Pour chaque crique, mesure la distance à chaque objet. La formule de haversine donne la distance entre deux points du globe.
-indice: Autour de 47 degrés, 0,001 de latitude fait 111 mètres, mais 0,001 de longitude n'en fait que 75.
 indice_en: For each cove, measure the distance to every object. The haversine formula gives the distance between two points on the globe.
-indice_en: Around 47 degrees, 0.001 of latitude is 111 metres, but 0.001 of longitude is only 75.
 notion: geolocalisation/cartes
 notion: geolocalisation/indices
 notion: python/fonctions

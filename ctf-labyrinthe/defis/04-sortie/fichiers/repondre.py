@@ -2,11 +2,12 @@ import hashlib
 import sys
 
 SEL = "00b15af8a12c3302"
-BOITE = bytes.fromhex("d822afe31dc5d0226f5bdf49407c72268d7e97ee0fda4cc04d6eb7cdd0")
+BOITE = bytes.fromhex("c3e74c286ab180a665035d25c64cf584495302bbe10d1c6e082674766d")
 
 
 def ouvrir(reponse):
-    masque = hashlib.pbkdf2_hmac("sha256", reponse.strip().lower().encode(), SEL.encode(), 150000, 32)
+    propre = " ".join(reponse.lower().split()).rstrip(" .")
+    masque = hashlib.pbkdf2_hmac("sha256", propre.encode(), SEL.encode(), 600000, 32)
     return bytes(a ^ b for a, b in zip(BOITE, masque))
 
 

@@ -7,9 +7,7 @@ consigne: L'intrus a fait sortir un fichier sans que personne ne le voie : il l'
 consigne: Retrouve ces demandes dans dns.log, remets les morceaux dans l'ordre et décode-les.
 consigne_en: The intruder got a file out without being seen: they cut it into site names asked to the DNS server, one small piece at a time.
 consigne_en: Find these requests in dns.log, put the pieces in order and decode them.
-indice: Un domaine revient sans cesse avec un début différent à chaque fois.
 indice: Le nombre au début est le numéro du morceau. Le reste est de la base 16.
-indice_en: One domain keeps coming back with a different start each time.
 indice_en: The number at the start is the piece number. The rest is base 16.
 notion: reseau/dns
 notion: shell/trier

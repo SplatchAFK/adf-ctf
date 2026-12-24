@@ -7,9 +7,7 @@ consigne: Une image compressée de la lampe a été coupée en 24 morceaux, dans
 consigne: Attention, l'ordre alphabétique n'est pas l'ordre des numéros.
 consigne_en: A compressed drawing of the lamp was cut into 24 pieces, in the pieces folder. Put them back end to end in the right order, then decompress the result.
 consigne_en: Careful, alphabetical order is not number order.
-indice: cat colle plusieurs fichiers bout à bout.
 indice: ls -v ou sort -V rangent 2 avant 10. La commande file te dira de quoi il s'agit une fois collé.
-indice_en: cat glues several files end to end.
 indice_en: ls -v or sort -V put 2 before 10. The file command will tell you what it is once glued.
 notion: shell/archives
 notion: shell/jokers

@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: routes.txt describes 1200 paths between 300 rooms: start, end, price. Each path works in both directions.
 consigne_en: What is the lowest price to go from room 1 to room 300?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Le chemin avec le moins de salles n'est pas forcément le moins cher.
 indice: Cherche « algorithme de Dijkstra » : on visite toujours la salle la moins chère d'abord.
-indice_en: The path with the fewest rooms is not always the cheapest.
 indice_en: Look up « Dijkstra's algorithm »: always visit the cheapest room first.
 notion: algorithmes/graphes
 notion: algorithmes/plus-court-chemin

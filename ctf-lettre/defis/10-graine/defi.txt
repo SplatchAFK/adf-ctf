@@ -7,9 +7,7 @@ consigne: masquer.py est le programme de l'auteur. Il fabrique son masque avec u
 consigne: Retrouve le message de secret.hex.
 consigne_en: masquer.py is the author's program. It builds its mask with a list of numbers that looks random. But everything starts from a seed, and the seed is small.
 consigne_en: Recover the message of secret.hex.
-indice: La graine est entre 0 et 65535. Ton ordinateur les essaie toutes en quelques secondes.
 indice: Pour chaque graine, démasque seulement les 14 premiers signes et regarde s'ils font flag_des_fous{
-indice_en: The seed is between 0 and 65535. Your computer tries them all in a few seconds.
 indice_en: For each seed, unmask only the first 14 signs and check whether they spell flag_des_fous{
 notion: c/hexadecimal-binaire
 notion: python/boucles

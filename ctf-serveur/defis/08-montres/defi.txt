@@ -10,9 +10,7 @@ consigne_en: Three machines saw the intruder, but their clocks are not in the sa
 consigne_en: Among all the lines of the three logs, which one came first? Answer with the code word of that line, then its time in universal time, like this: torane 05:10:00
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Ramène tout à la même heure : 05:10 +0300 correspond à 02:10 en temps universel.
-indice: Attention au passage de minuit : la date aussi peut changer.
 indice_en: Bring everything to the same clock: 05:10 +0300 is 02:10 in universal time.
-indice_en: Watch out for midnight: the date can change too.
 notion: linux/journaux
 notion: python/texte
 empreinte: 97ee238a544b1e6cf05574774b5c6ab35f7fdaf60e4291919938188c94756ba2

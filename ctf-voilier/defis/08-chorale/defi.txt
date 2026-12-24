@@ -9,12 +9,8 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: The next day, dozens of accounts write that the Espadon sank alone, in a storm. They all use the same sentence, give or take a few capitals, signs and spaces.
 consigne_en: fil.jsonl holds every message. Which account launched the sentence first?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Chaque ligne est un petit objet JSON : json.loads(ligne) en Python.
 indice: Nettoie chaque texte avant de compter : tout en minuscules, et seulement les lettres. Puis cherche le texte qui revient le plus.
-indice: Les lignes ne sont pas dans l'ordre du temps.
-indice_en: Each line is a small JSON object: json.loads(line) in Python.
 indice_en: Clean each text before counting: all lowercase, letters only. Then look for the text that comes back the most.
-indice_en: The lines are not in time order.
 notion: reseaux-enquete/campagne
 notion: reseaux-enquete/faux
 notion: python/dictionnaires

@@ -4,10 +4,10 @@ niveau: 1
 partie: Sur le comptoir
 partie_en: On the counter
 consigne: facture.txt ne ressemble à aucun texte quand on l'affiche. Son nom ment. Trouve ce que c'est vraiment, puis ouvre-le avec le bon programme.
+consigne: Sous Windows avec WSL, « explorer.exe NOM » ouvre l'image. Sur Mac, « open NOM ». Ailleurs, « xdg-open NOM ».
 consigne_en: facture.txt does not look like any text when you print it. Its name lies. Find what it really is, then open it with the right program.
+consigne_en: On Windows with WSL, « explorer.exe NOM » opens the picture. On a Mac, « open NOM ». Elsewhere, « xdg-open NOM ».
 indice: La commande file regarde les premiers octets, pas le nom.
-indice: Sous Windows avec WSL, « explorer.exe image.png » ouvre l'image. Sur Mac, « open image.png ». Ailleurs, « xdg-open image.png ».
 indice_en: The file command looks at the first bytes, not the name.
-indice_en: On Windows with WSL, « explorer.exe image.png » opens the picture. On a Mac, « open image.png ». Elsewhere, « xdg-open image.png ».
 notion: shell/copier-deplacer
 empreinte: c0778094a8253ac2d370d0879818f0c2502ca88ba90a7089318df1f7149d1a25

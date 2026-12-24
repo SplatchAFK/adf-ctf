@@ -5,14 +5,13 @@ partie: La réponse
 partie_en: The answer
 consigne: Ce serveur ne parle pas en lignes de texte. Son protocole est décrit dans PROTOCOLE.txt : une taille, un genre, un contenu et un contrôle.
 consigne: Demande-lui les 5 morceaux du drapeau.
-consigne: Lance python3 serveur.py dans un terminal, et parle-lui depuis un autre, sur le port 9042. Règle : ne lis pas serveur.py.
+consigne: Lance adf gardien dans un terminal, et parle-lui depuis un autre, sur le port 9042. Son code n'est pas chez toi, comme celui d'un vrai serveur.
 consigne_en: This server does not speak in lines of text. Its protocol is described in PROTOCOLE.txt: a size, a kind, a content and a checksum.
 consigne_en: Ask it for the 5 pieces of the flag.
-consigne_en: Run python3 serveur.py in one terminal, and talk to it from another one, on port 9042. Rule: do not read serveur.py.
+consigne_en: Run adf gardien in one terminal, and talk to it from another one, on port 9042. Its code is not on your side, as with a real server.
 indice: struct.pack(">H", taille) écrit un nombre sur deux octets, le plus fort en premier.
-indice: Lis exactement le nombre d'octets annoncé : recv peut en rendre moins que demandé.
 indice_en: struct.pack(">H", size) writes a number on two bytes, strongest first.
-indice_en: Read exactly the announced number of bytes: recv can return fewer than you asked.
 notion: c/fichier-binaire
 notion: reseau/couches
-empreinte: 5ba192dc00804ebb1a9e357db8b932388d31432ee0d587264af831ab1d5c6bb4
+gardien: python3
+empreinte: 89fce8cf68291f03b68548e16e64654fd700503f0cc45d1ef301d04ac89828c2

@@ -8,9 +8,7 @@ consigne: Essayer tous les mots prendrait des milliards d'années. Mais ici, tu 
 consigne_en: serrure.py is too kind: after each try, it tells you how many signs are right from the start. The password has 12 signs, lowercase letters and digits.
 consigne_en: Trying every word would take billions of years. But here you do not need to.
 indice: Cherche le premier signe tout seul : 36 essais au plus. Puis le deuxième.
-indice: from serrure import crans te donne la fonction qui compte.
 indice_en: Search the first sign alone: 36 tries at most. Then the second one.
-indice_en: from serrure import crans gives you the function that counts.
 notion: mots-de-passe/attaques
 notion: python/fonctions
 empreinte: c8d27f13b76efdf6de06606a60245f475d4149957e668b7841fee30589453007

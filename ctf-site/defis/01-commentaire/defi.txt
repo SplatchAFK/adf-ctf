@@ -4,12 +4,11 @@ niveau: 1
 partie: L'entrée
 partie_en: The entrance
 consigne: La page d'accueil est « en travaux ». Son auteur a laissé une note pour lui-même, que le navigateur ne montre pas.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: The home page is « under construction ». Its author left a personal note that the browser does not show.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
 indice: Dans ton navigateur, Ctrl+U montre le code de la page.
-indice: Un commentaire HTML est écrit entre <!-- et -->.
 indice_en: In your browser, Ctrl+U shows the code of the page.
-indice_en: An HTML comment is written between <!-- and -->.
 notion: reseau/http
-empreinte: 765ea4e21c8216c5935904c6f4f8891b614068b1bf0b45b82d418a14adfd9431
+gardien: python3
+empreinte: 439976df03b8b0538e27269016a6ceb39a049c910bc13487d39b03ec716010ab

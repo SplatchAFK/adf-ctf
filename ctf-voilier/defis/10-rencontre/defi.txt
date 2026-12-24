@@ -12,9 +12,7 @@ consigne_en: Out at sea, another boat waited for it and stayed within 150 metres
 consigne_en: What is its name, and at which minute do the two boats first get within 150 metres? Answer with both, like this: Korrigan 23:15
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Compare les deux fichiers minute par minute : la même heure, puis la distance.
-indice: Un bateau peut le croiser de très près pendant quelques minutes. C'est la durée qui compte, pas la distance la plus courte.
 indice_en: Compare the two files minute by minute: same time, then the distance.
-indice_en: A boat can pass very close for a few minutes. What matters is how long, not the shortest distance.
 notion: bateaux-avions/silence
 notion: analyser-enquete/relier
 notion: python/dictionnaires

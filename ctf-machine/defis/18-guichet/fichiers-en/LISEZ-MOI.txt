@@ -1,1 +1,4 @@
-The counter knows the flag, but tells nobody. Yet it repeats everything you give it.
+This counter is a copy: its secret is worthless, but it has the same flaw as the real one.
+The real counter is held by the keeper, with the real flag.
+Try here: sh guichet.sh Nour
+Do it again in front of the keeper: adf gardien Nour

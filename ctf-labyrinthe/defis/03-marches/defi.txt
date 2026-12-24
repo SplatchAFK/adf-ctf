@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: A staircase has 60 steps. You climb 1, 2 or 3 steps at a time, and never put your foot on a broken one. The broken steps are in cassees.txt.
 consigne_en: How many ways are there to land exactly on step 60?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Pour arriver sur une marche, tu viens forcément d'une des trois précédentes.
 indice: Compte marche après marche en gardant les résultats : n'explore pas tous les chemins un par un.
-indice_en: To reach a step, you must come from one of the three before it.
 indice_en: Count step after step and keep the results: do not explore every path one by one.
 notion: algorithmes/programmation-dynamique
 notion: python/listes

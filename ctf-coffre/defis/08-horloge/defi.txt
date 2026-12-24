@@ -8,9 +8,7 @@ consigne: Le mot de passe a été fabriqué le 14 juin 2025 entre 14 h et 15 h, 
 consigne_en: The strong room uses a real password generator: generer.py. Sixteen random signs, impossible to guess. Except that the randomness starts from the clock.
 consigne_en: The password was made on 14 June 2025 between 14:00 and 15:00, universal time.
 indice: Une heure contient 3600 secondes, donc 3600 mots de passe possibles.
-indice: calendar.timegm((2025, 6, 14, 14, 0, 0)) donne la première seconde.
 indice_en: An hour has 3600 seconds, so 3600 possible passwords.
-indice_en: calendar.timegm((2025, 6, 14, 14, 0, 0)) gives the first second.
 notion: mots-de-passe/gestionnaire
 notion: python/modules
 empreinte: c2f68682efc430592c40a5e83b09ba677957fab4c4dfb38cbcdf8374f005152d

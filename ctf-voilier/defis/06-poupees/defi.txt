@@ -10,9 +10,7 @@ consigne_en: The Espadon belongs to a company named Quai Nord 7. It belongs to a
 consigne_en: parts.csv says who owns how much of each company. Follow the largest owner each time. Which person do you find at the end?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Écris les étapes sur une feuille, ou fais une boucle : tant que le propriétaire est aussi une société, continue.
-indice: Une société peut avoir plusieurs propriétaires. Compare les nombres, pas les textes : 9 est plus petit que 60.
 indice_en: Write the steps on paper, or make a loop: as long as the owner is also a company, go on.
-indice_en: A company can have several owners. Compare numbers, not texts: 9 is smaller than 60.
 notion: suivre-argent/ecrans
 notion: registres/proprietaire
 notion: python/dictionnaires

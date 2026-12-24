@@ -9,9 +9,7 @@ consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le dr
 consigne_en: The same kind of maze, but with three doors, A, B and C, and three keys, a, b and c. A door only opens if you already picked up its key. You start at D, the goal is the @ sign.
 consigne_en: What is the smallest number of steps?
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
-indice: Être sur une case avec une clé ou sans clé, ce n'est pas la même situation.
 indice: Fais la même recherche qu'avant, mais retiens (case, clés en main) au lieu de la case seule.
-indice_en: Being on a square with a key or without it is not the same situation.
 indice_en: Do the same search as before, but remember (square, keys in hand) instead of the square alone.
 notion: algorithmes/graphes
 empreinte: d28e57ab43ec3111cfc0a2b0c12c21567bf409d857b0fd615e5f1e33eec27411

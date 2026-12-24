@@ -8,8 +8,6 @@ consigne: Le bon mot fait afficher OK : c'est l'intérieur du drapeau. Le mode d
 consigne_en: Here each sign depends on the one before. If you are wrong at the start, everything else is wrong.
 consigne_en: The right word prints OK: it is the inside of the flag. The manual of the machine is included.
 indice: Note la valeur du registre qui survit d'un tour à l'autre.
-indice: Commence par le premier signe : la valeur de départ est connue.
 indice_en: Write down the value of the register that survives from one round to the next.
-indice_en: Start with the first sign: the starting value is known.
 notion: c/boucle-while
 empreinte: 74cf626bde6408044e787c056acaa56f1b6f94edf4620942e02f7cca120c2e32

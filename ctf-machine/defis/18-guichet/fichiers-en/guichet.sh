@@ -1,5 +1,5 @@
 #!/bin/sh
-secret=$(base64 -d < .registre)
+secret="this is the copy, go and see the keeper"
 if [ $# -ne 1 ]; then
 	echo "Usage: sh guichet.sh YOUR_NAME"
 	exit 2

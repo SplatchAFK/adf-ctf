@@ -6,9 +6,7 @@ partie_en: The invisible ink
 consigne: L'auteur croyait bien faire : une empreinte SHA-256 ne se remonte pas. Il a donc écrit une empreinte par signe du drapeau. Chaque ligne est l'empreinte du texte « place:signe », par exemple 1:f pour la première.
 consigne_en: The author thought it was safe: a SHA-256 fingerprint cannot be reversed. So they wrote one fingerprint per sign of the flag. Each line is the fingerprint of the text « place:sign », for example 1:f for the first one.
 indice: Une empreinte ne se remonte pas, mais tu peux calculer celles de tous les signes possibles.
-indice: printf %s '1:f' | sha256sum
 indice_en: A fingerprint cannot be reversed, but you can compute the ones of all possible signs.
-indice_en: printf %s '1:f' | sha256sum
 notion: mots-de-passe/hachage
 notion: python/boucles
 empreinte: ed5b86669d13c96ec29735c9562c62a5588ddb752e6e1d4f7622c165791204dd

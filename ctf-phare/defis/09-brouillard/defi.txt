@@ -8,9 +8,7 @@ consigne: Huit signes invisibles font une lettre.
 consigne_en: brouillard.txt looks like a poem. Yet it weighs much more than what you see: something hides at the end of each line.
 consigne_en: Eight invisible signs make one letter.
 indice: cat -A montre les tabulations et les fins de ligne.
-indice: Une espace vaut 0, une tabulation vaut 1.
 indice_en: cat -A shows tabs and line ends.
-indice_en: A space is 0, a tab is 1.
 notion: shell/lire-un-fichier
 notion: c/hexadecimal-binaire
 empreinte: af84538dbdf9f94955b7381f193b63b41dcadf4018ae33253be879a8d540d78e

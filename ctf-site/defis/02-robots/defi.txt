@@ -4,10 +4,11 @@ niveau: 1
 partie: L'entrée
 partie_en: The entrance
 consigne: Beaucoup de sites ont un fichier qui demande aux moteurs de recherche de ne pas visiter certaines pages. C'est poli, mais ça montre aussi où regarder.
-consigne: Lance python3 site.py, puis ouvre http://localhost:8042. Règle : attaque le site par son adresse, sans lire site.py.
+consigne: Lance adf gardien, puis ouvre http://localhost:8042 dans ton navigateur. Comme un vrai site, son code n'est pas chez toi : tout se passe par son adresse.
 consigne_en: Many sites have a file that asks search engines not to visit some pages. It is polite, but it also shows where to look.
-consigne_en: Run python3 site.py, then open http://localhost:8042. Rule: attack the site through its address, without reading site.py.
+consigne_en: Run adf gardien, then open http://localhost:8042 in your browser. As with a real website, its code is not on your side: everything goes through its address.
 indice: Ce fichier porte toujours le même nom, à la racine du site : /robots.txt
 indice_en: This file always has the same name, at the root of the site: /robots.txt
 notion: failles-web/controle-acces
-empreinte: bab53987b2fffeee09aff4b666ec55d820f51e7c404a96227d6440fa538d4a6a
+gardien: python3
+empreinte: 0ee8fbaf1e0b108c8e0d50b520cd7c44bec34097242a9e45ba6f9ea17b00d893

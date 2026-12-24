@@ -6,9 +6,7 @@ partie_en: The memory
 consigne: Le drapeau est coupé en deux. Une moitié est sur une autre branche, l'autre sur une étiquette. Assemble-les dans cet ordre.
 consigne_en: The flag is cut in two. One half is on another branch, the other on a tag. Put them together in that order.
 indice: git branch -a liste toutes les branches, git tag -n toutes les étiquettes avec leur message.
-indice: git show branche:fichier affiche un fichier d'une autre branche sans en changer.
 indice_en: git branch -a lists all branches, git tag -n all tags with their message.
-indice_en: git show branch:file displays a file from another branch without switching.
 notion: git/creer-branche
 notion: git/lire-historique
 empreinte: d4ca9766923363f626e3b93e7ee09e6f0c801baa841241d47c768f29312357b0

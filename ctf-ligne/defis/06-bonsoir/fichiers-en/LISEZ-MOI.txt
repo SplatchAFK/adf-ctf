@@ -1,0 +1,6 @@
+This folder does not hold the server: the keeper runs it, on your computer.
+
+  adf gardien          the server listens on port 9042
+  adf gardien 9050     the same, on another port
+
+Leave this terminal open and talk to the server from another one.

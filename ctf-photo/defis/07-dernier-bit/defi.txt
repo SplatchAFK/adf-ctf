@@ -5,9 +5,7 @@ partie: La chambre noire
 partie_en: The darkroom
 consigne: Changer le dernier bit d'une couleur ne se voit pas. Dans phare.png, le dernier bit du rouge de chaque pixel, de gauche à droite puis de haut en bas, écrit un message. Huit bits font une lettre, le plus fort en premier.
 consigne_en: Changing the last bit of a colour cannot be seen. In phare.png, the last bit of the red of each pixel, from left to right then top to bottom, writes a message. Eight bits make a letter, the strongest first.
-indice: rouge % 2 donne le dernier bit.
 indice: Pillow donne les pixels avec Image.open(...).getdata(). Tu peux l'installer avec pip.
-indice_en: red % 2 gives the last bit.
 indice_en: Pillow gives the pixels with Image.open(...).getdata(). You can install it with pip.
 notion: c/hexadecimal-binaire
 notion: python/boucles

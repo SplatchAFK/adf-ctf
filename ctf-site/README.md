@@ -1,6 +1,6 @@
 # Le site abandonné
 
-Neuf petits sites qui tournent seulement sur ton ordinateur, et une faille dans chacun. Ouvre-les dans ton navigateur et cherche ce que leur auteur a oublié.
+Dix petits sites qui tournent seulement sur ton ordinateur, et une faille dans chacun. Ouvre-les dans ton navigateur et cherche ce que leur auteur a oublié.
 
 | N° | Défi | Partie | Niveau |
 |---|---|---|---|

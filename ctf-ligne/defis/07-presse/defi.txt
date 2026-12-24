@@ -4,13 +4,12 @@ niveau: 3
 partie: La réponse
 partie_en: The answer
 consigne: Le serveur pose 60 opérations et te laisse 8 secondes pour tout. À la main, c'est impossible : écris un programme qui lit, calcule et répond.
-consigne: Lance python3 serveur.py dans un terminal, et parle-lui depuis un autre, sur le port 9042. Règle : ne lis pas serveur.py.
+consigne: Lance adf gardien dans un terminal, et parle-lui depuis un autre, sur le port 9042. Son code n'est pas chez toi, comme celui d'un vrai serveur.
 consigne_en: The server asks 60 calculations and gives you 8 seconds for all of them. By hand it is impossible: write a program that reads, computes and answers.
-consigne_en: Run python3 serveur.py in one terminal, and talk to it from another one, on port 9042. Rule: do not read serveur.py.
+consigne_en: Run adf gardien in one terminal, and talk to it from another one, on port 9042. Its code is not on your side, as with a real server.
 indice: socket.create_connection(("localhost", 9042)).makefile("rw") se lit et s'écrit comme un fichier. Pense à flush().
-indice: Une ligne ressemble à : 412 * 7 + 90 = ?
 indice_en: socket.create_connection(("localhost", 9042)).makefile("rw") reads and writes like a file. Remember flush().
-indice_en: A line looks like: 412 * 7 + 90 = ?
 notion: reseau/ports-tcp-udp
 notion: python/boucles
-empreinte: 50e96f80415db9ca83544b93260c908185d880e9042f4420b7767ba176833eb1
+gardien: python3
+empreinte: 25dcaaf5cbb078566d1c69adb178dce5e805ada1bd1f3cc0d40b8e51ddb0eaba

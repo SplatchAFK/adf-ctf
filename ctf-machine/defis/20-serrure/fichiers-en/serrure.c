@@ -2,7 +2,7 @@
 
 enum { NOM = 8, ACCES = 8, FICHE = 12 };
 
-static const unsigned char contenu[] = {61, 55, 58, 60, 4, 63, 62, 40, 4, 61, 52, 46, 40, 32, 23, 1, 12, 2, 25, 15, 104, 99, 9, 1, 22, 11, 24, 13, 38};
+static const char contenu[] = "Open! Do the same thing in front of the keeper: adf gardien";
 
 int main(int nombre, char **mots)
 {
@@ -18,8 +18,6 @@ int main(int nombre, char **mots)
 	printf("Hello %.*s. Access: %c\n", NOM, fiche, fiche[ACCES]);
 	if (fiche[ACCES] != 'O')
 		return 1;
-	for (size_t i = 0; i < sizeof contenu; i++)
-		putchar(contenu[i] ^ 91);
-	putchar('\n');
+	puts(contenu);
 	return 0;
 }

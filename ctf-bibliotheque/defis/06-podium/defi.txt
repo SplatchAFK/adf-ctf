@@ -7,9 +7,7 @@ consigne: Il y a 14 rayons. Dans chacun, prends le livre qui a le plus de pages,
 consigne: python3 demander.py "SELECT ..." pose ta question à bibliotheque.db.
 consigne_en: There are 14 shelves. In each one, take the book with the most pages and write down its signe. Write these 14 signs in the alphabetical order of the shelves: that is the inside of the flag.
 consigne_en: python3 demander.py "SELECT ..." asks bibliotheque.db your question.
-indice: MAX(pages) avec GROUP BY rayon donne le nombre de pages. Il faut ensuite retrouver le livre.
 indice: ROW_NUMBER() OVER (PARTITION BY rayon ORDER BY pages DESC) numérote les livres dans chaque rayon.
-indice_en: MAX(pages) with GROUP BY rayon gives the number of pages. Then you need to find the book.
 indice_en: ROW_NUMBER() OVER (PARTITION BY rayon ORDER BY pages DESC) numbers the books inside each shelf.
 notion: sql/compter
 notion: sql/sous-requetes

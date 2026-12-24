@@ -6,9 +6,7 @@ partie_en: The memory
 consigne: Le dossier feuilles contient des dizaines de petits fichiers mélangés. Chacun porte un numéro de page et un signe. Remets les signes dans l'ordre pour lire le drapeau.
 consigne_en: The feuilles folder holds dozens of small shuffled files. Each one has a page number and a sign. Put the signs in order to read the flag.
 indice: paste - - réunit deux lignes en une seule : le numéro et le signe se retrouvent côte à côte.
-indice: Il reste à trier par numéro, puis à garder la dernière colonne.
 indice_en: paste - - joins two lines into one: the number and the sign end up side by side.
-indice_en: Then sort by number and keep the last column.
 notion: shell/trier
 notion: shell/tube
 notion: shell/extraire-et-remplacer
