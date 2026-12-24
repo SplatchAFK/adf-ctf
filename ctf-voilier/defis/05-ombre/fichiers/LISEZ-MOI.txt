@@ -1,0 +1,3 @@
+heure : heure universelle
+hauteur : angle du soleil au-dessus de l'horizon, en degrés
+azimut : direction du soleil, en degrés (90 = est, 180 = sud, 270 = ouest)

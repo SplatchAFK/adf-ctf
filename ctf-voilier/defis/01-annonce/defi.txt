@@ -1,0 +1,18 @@
+titre: La petite annonce
+titre_en: The classified ad
+niveau: 1
+partie: La piste
+partie_en: The trail
+consigne: L'Espadon était à vendre. annonce.html est une copie de la page, et le vendeur n'a pas signé.
+consigne: Mais une page contient plus que ce qu'elle montre. Quel pseudo se cache dedans ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: The Espadon was for sale. annonce.html is a copy of the page, and the seller did not sign.
+consigne_en: But a page holds more than what it shows. Which username is hidden inside?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Ouvre le fichier avec un éditeur de texte, pas avec un navigateur.
+indice: Les balises meta décrivent la page. L'une d'elles dit qui l'a écrite.
+indice_en: Open the file with a text editor, not with a browser.
+indice_en: The meta tags describe the page. One of them says who wrote it.
+notion: noms-domaine/dedans
+notion: osint-debuter/premiere
+empreinte: 1f343fcf29a5754817fc8e87856bd30cf6bb2a3659bd619b1d527d21757ce3ad

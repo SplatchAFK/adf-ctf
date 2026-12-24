@@ -1,0 +1,18 @@
+titre: Le quai sans nom
+titre_en: The nameless quay
+niveau: 2
+partie: La piste
+partie_en: The trail
+consigne: ecume.du.soir77 a publié quai.png, sans dire où. L'appareil photo, lui, l'a noté dans le fichier.
+consigne: Quel port de ports.csv est le plus proche ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: ecume.du.soir77 posted quai.png without saying where. The camera wrote it down in the file.
+consigne_en: Which port of ports.csv is the closest?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: exiftool quai.png affiche les informations cachées. Il s'installe en une commande. Sinon, elles sont dans le morceau eXIf du fichier PNG.
+indice: Degrés, minutes, secondes : divise les minutes par 60 et les secondes par 3600. Une longitude ouest est négative.
+indice_en: exiftool quai.png shows the hidden information. It installs in one command. Otherwise, it is in the eXIf chunk of the PNG file.
+indice_en: Degrees, minutes, seconds: divide minutes by 60 and seconds by 3600. A west longitude is negative.
+notion: metadonnees/photo
+notion: geolocalisation/coordonnees
+empreinte: 5087888c1021eeabebfb8ea3755917d73b14922a858ad4d976dd4133e0df03b2

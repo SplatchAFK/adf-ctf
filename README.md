@@ -9,6 +9,7 @@ Une famille de modules de l'Atlas des fous : des séries de défis où il faut t
 | `ctf-lettre` | La lettre scellée | Codes secrets |
 | `ctf-coffre` | Le coffre de la banque | Mots de passe |
 | `ctf-photo` | La photo trop bavarde | Images et fichiers |
+| `ctf-voilier` | Le voilier disparu | Enquête OSINT |
 | `ctf-serveur` | Nuit blanche au serveur | Enquête dans les journaux |
 | `ctf-site` | Le site abandonné | Failles du web |
 | `ctf-ligne` | La ligne sous la mer | Réseau |

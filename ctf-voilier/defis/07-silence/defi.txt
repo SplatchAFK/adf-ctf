@@ -1,0 +1,19 @@
+titre: Le bateau qui se tait
+titre_en: The boat that goes quiet
+niveau: 3
+partie: Les recoupements
+partie_en: Cross-checking
+consigne: Un bateau envoie sa position sans arrêt. L'Espadon a changé de numéro, mais une chose l'a trahi : dans la nuit, son signal s'est coupé pendant plus de quatre heures, puis il est revenu.
+consigne: Quel est son numéro dans positions.csv ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: A boat sends its position all the time. The Espadon changed its number, but one thing gave it away: during the night, its signal stopped for more than four hours, then came back.
+consigne_en: What is its number in positions.csv?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Trie par numéro, puis par heure, et regarde l'écart entre deux lignes qui se suivent.
+indice: Plusieurs bateaux ont de petits trous d'une ou deux heures. Un seul dépasse quatre heures. Un bateau qui part et ne revient pas n'est pas un trou.
+indice_en: Sort by number, then by time, and look at the gap between two lines that follow each other.
+indice_en: Several boats have small gaps of an hour or two. Only one goes over four hours. A boat that leaves and never returns is not a gap.
+notion: bateaux-avions/silence
+notion: bateaux-avions/ais
+notion: shell/trier
+empreinte: fccdd813045fa6f82489d67172bdc066a0bc7f923d3a7f6e95f31535fda46d20

@@ -1,0 +1,3 @@
+heure: universal time
+hauteur: angle of the sun above the horizon, in degrees
+azimut: direction of the sun, in degrees (90 = east, 180 = south, 270 = west)

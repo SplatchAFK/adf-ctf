@@ -1,0 +1,6 @@
+id: ctf-voilier
+genre: ctf
+nom: Le voilier disparu
+description: Le voilier Espadon n'est jamais rentré au port. Personne ne parle, mais tout a laissé des traces publiques : une annonce, une photo, une ombre, un signal. Dix questions pour retrouver ce qui s'est passé.
+version: 0.1.0
+base: 0.1.0

@@ -1,0 +1,19 @@
+titre: La crique
+titre_en: The cove
+niveau: 4
+partie: La vérité
+partie_en: The truth
+consigne: Une dernière photo montre l'Espadon, ancré dans une crique. Autour, on voit un phare, une chapelle et un château d'eau. Aucune éolienne à l'horizon.
+consigne: carte.csv contient tous les objets de la côte. Quelle crique a les trois à moins de 800 mètres, et pas d'éolienne à moins de 3 kilomètres ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: One last photo shows the Espadon, at anchor in a cove. Around it you can see a lighthouse, a chapel and a water tower. No wind turbine on the horizon.
+consigne_en: carte.csv holds every object of the coast. Which cove has all three within 800 metres, and no wind turbine within 3 kilometres?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Pour chaque crique, mesure la distance à chaque objet. La formule de haversine donne la distance entre deux points du globe.
+indice: Autour de 47 degrés, 0,001 de latitude fait 111 mètres, mais 0,001 de longitude n'en fait que 75.
+indice_en: For each cove, measure the distance to every object. The haversine formula gives the distance between two points on the globe.
+indice_en: Around 47 degrees, 0.001 of latitude is 111 metres, but 0.001 of longitude is only 75.
+notion: geolocalisation/cartes
+notion: geolocalisation/indices
+notion: python/fonctions
+empreinte: facbab953cfed6defb79ec9447c84c8165e6845ce8baebcb61ec54b4c735cb28

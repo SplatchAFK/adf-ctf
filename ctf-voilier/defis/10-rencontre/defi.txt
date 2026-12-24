@@ -1,0 +1,19 @@
+titre: La rencontre
+titre_en: The meeting
+niveau: 4
+partie: La vérité
+partie_en: The truth
+consigne: L'Espadon n'a pas coulé. Un bateau de pêche a retrouvé son vrai signal : espadon.csv donne ses positions de la nuit.
+consigne: Vers le large, un autre bateau l'a attendu et est resté à moins de 150 mètres de lui pendant plus d'une heure. voisins.csv contient tous les autres. Quel est son nom ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: The Espadon did not sink. A fishing boat recovered its real signal: espadon.csv gives its positions that night.
+consigne_en: Out at sea, another boat waited for it and stayed within 150 metres of it for more than an hour. voisins.csv holds all the others. What is its name?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Compare les deux fichiers minute par minute : la même heure, puis la distance.
+indice: Un bateau peut le croiser de très près pendant quelques minutes. C'est la durée qui compte, pas la distance la plus courte.
+indice_en: Compare the two files minute by minute: same time, then the distance.
+indice_en: A boat can pass very close for a few minutes. What matters is how long, not the shortest distance.
+notion: bateaux-avions/silence
+notion: analyser-enquete/relier
+notion: python/dictionnaires
+empreinte: e27034c8d281f5ab522d16642bed877de778cf537cf3ebcb51b202a295efd7c5

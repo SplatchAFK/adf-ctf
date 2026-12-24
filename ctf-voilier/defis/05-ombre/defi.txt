@@ -1,0 +1,18 @@
+titre: L'ombre du mât
+titre_en: The shadow of the mast
+niveau: 3
+partie: Les recoupements
+partie_en: Cross-checking
+consigne: Sur une autre photo du quai, prise le 14 mars 2026, le mât fait 12 mètres et son ombre 19,4 mètres. L'ombre part vers le nord-ouest.
+consigne: soleil.csv donne la hauteur du soleil ce jour-là, toutes les cinq minutes. À quelle heure la photo a-t-elle été prise ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: On another photo of the quay, taken on 14 March 2026, the mast is 12 metres tall and its shadow is 19.4 metres long. The shadow points north-west.
+consigne_en: soleil.csv gives the height of the sun that day, every five minutes. At what time was the photo taken?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Le mât, l'ombre et le rayon de soleil forment un triangle. tan(hauteur du soleil) = mât / ombre.
+indice: Le soleil passe deux fois à la même hauteur. L'ombre est à l'opposé du soleil : vers le nord-ouest, c'est le matin.
+indice_en: The mast, the shadow and the sun ray form a triangle. tan(height of the sun) = mast / shadow.
+indice_en: The sun reaches the same height twice. The shadow is opposite the sun: towards the north-west, it is the morning.
+notion: chronolocalisation/soleil
+notion: geolocalisation/ombres
+empreinte: 52ba16ab3895549f0f2d64742ab829bfa7072bbf39035e82063895e9346e1989

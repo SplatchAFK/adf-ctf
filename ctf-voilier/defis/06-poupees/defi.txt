@@ -1,0 +1,19 @@
+titre: Les poupées russes
+titre_en: The nesting dolls
+niveau: 3
+partie: Les recoupements
+partie_en: Cross-checking
+consigne: L'Espadon appartient à une société nommée Quai Nord 7. Elle appartient à une autre société, qui appartient à une autre...
+consigne: parts.csv dit qui possède combien de chaque société. Suis chaque fois le plus gros propriétaire. Quelle personne trouves-tu au bout ?
+consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
+consigne_en: The Espadon belongs to a company named Quai Nord 7. It belongs to another company, which belongs to another...
+consigne_en: parts.csv says who owns how much of each company. Follow the largest owner each time. Which person do you find at the end?
+consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
+indice: Écris les étapes sur une feuille, ou fais une boucle : tant que le propriétaire est aussi une société, continue.
+indice: Une société peut avoir plusieurs propriétaires. Compare les nombres, pas les textes : 9 est plus petit que 60.
+indice_en: Write the steps on paper, or make a loop: as long as the owner is also a company, go on.
+indice_en: A company can have several owners. Compare numbers, not texts: 9 is smaller than 60.
+notion: suivre-argent/ecrans
+notion: registres/proprietaire
+notion: python/dictionnaires
+empreinte: 92d0a4b0b779ed033f3b76379d2edcb434d093fa067b82e006f1d1f52bdd0e12
