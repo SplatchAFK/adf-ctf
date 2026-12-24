@@ -4,10 +4,10 @@ niveau: 4
 partie: La sortie
 partie_en: The way out
 consigne: Trois machines ont vu passer l'intrus, mais leurs horloges ne sont pas dans le même pays : regarde le décalage à la fin de chaque heure.
-consigne: Parmi toutes les lignes des trois journaux, laquelle est arrivée en premier ? Réponds avec le mot de code de cette ligne.
+consigne: Parmi toutes les lignes des trois journaux, laquelle est arrivée en premier ? Réponds avec le mot de code de cette ligne, puis son heure en temps universel, comme ceci : torane 05:10:00
 consigne: Donne ta réponse à repondre.py : s'il est d'accord, il affiche le drapeau.
 consigne_en: Three machines saw the intruder, but their clocks are not in the same country: look at the offset at the end of each time.
-consigne_en: Among all the lines of the three logs, which one came first? Answer with the code word of that line.
+consigne_en: Among all the lines of the three logs, which one came first? Answer with the code word of that line, then its time in universal time, like this: torane 05:10:00
 consigne_en: Give your answer to repondre.py: if it agrees, it prints the flag.
 indice: Ramène tout à la même heure : 05:10 +0300 correspond à 02:10 en temps universel.
 indice: Attention au passage de minuit : la date aussi peut changer.

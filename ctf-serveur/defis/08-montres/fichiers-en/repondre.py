@@ -2,7 +2,7 @@ import hashlib
 import sys
 
 SEL = "7b7a586beaa94358"
-BOITE = bytes.fromhex("72ac811259be539a1ec26667c299826f98388176ec65f316dd3585e27f")
+BOITE = bytes.fromhex("ee6e323e68d4d692890d9be803f1e8ac9f14bb3edd310570bcb0a4eab9")
 
 
 def ouvrir(reponse):
@@ -11,7 +11,7 @@ def ouvrir(reponse):
 
 
 if len(sys.argv) < 2:
-    print("Usage: python3 repondre.py YOUR_ANSWER   example : braane")
+    print("Usage: python3 repondre.py YOUR_ANSWER   example : torane 05:10:00")
     sys.exit(2)
 texte = ouvrir(" ".join(sys.argv[1:]))
 if texte.startswith(b"flag_des_fous"):
