@@ -2,5 +2,5 @@ id: ctf-phare
 genre: ctf
 nom: Le phare
 description: Le gardien du phare a disparu, mais son ordinateur est resté allumé. Fouille ses fichiers avec ton terminal, du quai jusqu'à la lanterne.
-version: 0.2.0
+version: 0.2.1
 base: 0.1.0

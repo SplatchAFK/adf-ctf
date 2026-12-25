@@ -1,5 +1,5 @@
-titre: Les sept cents différences
-titre_en: Seven hundred differences
+titre: Quinze cents différences
+titre_en: Fifteen hundred differences
 niveau: 3
 partie: Dans le tiroir
 partie_en: In the drawer

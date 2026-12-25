@@ -4,9 +4,9 @@ niveau: 2
 partie: Le couloir des coffres
 partie_en: The vault corridor
 consigne: comptes.csv donne, pour 300 personnes, l'empreinte SHA-256 de leur mot de passe et leur pense-bête. Sans sel, deux mots de passe identiques ont la même empreinte.
-consigne: Trouve les deux personnes qui ont le même, réunis leurs pense-bêtes, et ouvre la porte.
+consigne: Trouve les deux personnes qui ont le même, et réunis leurs pense-bêtes : il ne manque plus que deux lettres, au milieu. Trouve-les, puis ouvre la porte.
 consigne_en: comptes.csv gives, for 300 people, the SHA-256 fingerprint of their password and their reminder. Without salt, two identical passwords have the same fingerprint.
-consigne_en: Find the two people who share one, combine their reminders, and open the door.
+consigne_en: Find the two people who share one and combine their reminders: only two letters are missing, in the middle. Find them, then open the door.
 indice: cut, sort et uniq -d trouvent une valeur présente deux fois.
 indice_en: cut, sort and uniq -d find a value that appears twice.
 notion: mots-de-passe/hachage

@@ -2,5 +2,5 @@ id: ctf-photo
 genre: ctf
 nom: La photo trop bavarde
 description: Neuf fichiers trouvés chez un photographe. Aucun ne montre tout ce qu'il contient : textes cachés, images abîmées, pixels trop sombres et un répondeur en morse.
-version: 0.2.0
+version: 0.2.1
 base: 0.1.0

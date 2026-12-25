@@ -2,5 +2,5 @@ id: ctf-ligne
 genre: ctf
 nom: La ligne sous la mer
 description: Un câble au fond de l'océan, et quelqu'un qui écoute. Lis de vraies captures de réseau, puis écris tes propres programmes pour répondre à des serveurs pressés.
-version: 0.2.0
+version: 0.2.1
 base: 0.1.0

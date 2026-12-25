@@ -8,7 +8,7 @@ consigne: Remets-les, puis regarde l'image.
 consigne: Sous Windows avec WSL, « explorer.exe NOM » ouvre l'image. Sur Mac, « open NOM ». Ailleurs, « xdg-open NOM ».
 consigne_en: negatif.png no longer opens: its first eight bytes were wiped. Every PNG file in the world starts with the same eight bytes.
 consigne_en: Put them back, then look at the picture.
-consigne_en: On Windows with WSL, « explorer.exe NOM » opens the picture. On a Mac, « open NOM ». Elsewhere, « xdg-open NOM ».
+consigne_en: On Windows with WSL, « explorer.exe NAME » opens the picture. On a Mac, « open NAME ». Elsewhere, « xdg-open NAME ».
 indice: Compare avec une image qui marche : xxd autre.png | head -1. Le défi en fournit une.
 indice_en: Compare with a picture that works: xxd autre.png | head -1. The challenge gives you one.
 notion: c/fichier-binaire

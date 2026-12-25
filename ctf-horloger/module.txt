@@ -2,5 +2,5 @@ id: ctf-horloger
 genre: ctf
 nom: L'horloger
 description: Un horloger a construit sa propre machine, avec douze instructions. Ses montres ne s'ouvrent qu'avec le bon mot. Démonte-les, instruction après instruction.
-version: 0.2.0
+version: 0.2.1
 base: 0.1.0
