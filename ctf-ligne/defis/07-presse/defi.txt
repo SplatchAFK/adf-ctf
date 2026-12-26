@@ -7,8 +7,8 @@ consigne: Le serveur pose 60 opérations et te laisse 8 secondes pour tout. À l
 consigne: Lance adf gardien dans un terminal, et parle-lui depuis un autre, sur le port 9042. Son code n'est pas chez toi, comme celui d'un vrai serveur.
 consigne_en: The server asks 60 calculations and gives you 8 seconds for all of them. By hand it is impossible: write a program that reads, computes and answers.
 consigne_en: Run adf gardien in one terminal, and talk to it from another one, on port 9042. Its code is not on your side, as with a real server.
-indice: socket.create_connection(("localhost", 9042)).makefile("rw") se lit et s'écrit comme un fichier. Pense à flush().
-indice_en: socket.create_connection(("localhost", 9042)).makefile("rw") reads and writes like a file. Remember flush().
+indice: En Python, socket.create_connection(("localhost", 9042)).makefile("rw") se lit et s'écrit comme un fichier. Pense à flush().
+indice_en: In Python, socket.create_connection(("localhost", 9042)).makefile("rw") reads and writes like a file. Remember flush().
 notion: reseau/ports-tcp-udp
 notion: python/boucles
 gardien: python3

@@ -9,8 +9,8 @@ consigne: Lance adf gardien dans un terminal, et parle-lui depuis un autre, sur 
 consigne_en: This server does not speak in lines of text. Its protocol is described in PROTOCOLE.txt: a size, a kind, a content and a checksum.
 consigne_en: Ask it for the 5 pieces of the flag.
 consigne_en: Run adf gardien in one terminal, and talk to it from another one, on port 9042. Its code is not on your side, as with a real server.
-indice: struct.pack(">H", taille) écrit un nombre sur deux octets, le plus fort en premier.
-indice_en: struct.pack(">H", size) writes a number on two bytes, strongest first.
+indice: En Python, struct.pack(">H", taille) écrit un nombre sur deux octets, le plus fort en premier.
+indice_en: In Python, struct.pack(">H", size) writes a number on two bytes, strongest first.
 notion: c/fichier-binaire
 notion: reseau/couches
 gardien: python3

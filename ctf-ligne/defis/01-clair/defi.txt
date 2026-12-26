@@ -7,8 +7,8 @@ consigne: Quelqu'un s'est connecté à un vieux site en http, sans le « s ». S
 consigne: python3 paquets.py capture.pcap affiche la capture ligne par ligne. Wireshark et tcpdump savent aussi l'ouvrir.
 consigne_en: Someone logged in to an old site with http, without the « s ». Their password crossed the cable with no protection at all.
 consigne_en: python3 paquets.py capture.pcap prints the capture line by line. Wireshark and tcpdump can open it too.
-indice: Un formulaire envoyé commence par POST.
-indice_en: A submitted form starts with POST.
+indice: Dans la liste des paquets, cherche celui qui contient le mot POST : c'est un formulaire envoyé. Ce n'est pas une commande.
+indice_en: In the list of packets, look for the one that contains the word POST: it is a submitted form. It is not a command.
 notion: reseau/http
 notion: reseau/chiffrement
 empreinte: 3116b1aba940e5198802bb60316b94bd8d2a57b655b9d415e254f79818930183
